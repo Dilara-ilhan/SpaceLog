@@ -11,84 +11,112 @@
 <h2 class="site-adi">SpaceLog</h2>
 <nav aria-label="Ana menü">
 <ul>
-<li><a href="index.html"><img alt="" height="16" src="img/home.png" width="16"/> Ana Sayfa</a></li>
-<li><a href="hakkimda.html"><img alt="" height="16" src="img/minik-yildiz.png" width="16"/> Hakkımda</a></li>
-<li><a href="gunluk.html"><img alt="" height="16" src="img/minik-yildiz.png" width="16"/> Günlük</a></li>
-<li><a href="uydu.html"><img alt="" height="16" src="img/minik-uydu.png" width="16"/> Model Uydu</a></li>
-<li><a href="mekanik.html"><img alt="" height="16" src="img/minik-arac.png" width="16"/> Mekanik</a></li>
-<li><a href="elektronik.html"><img alt="" height="16" src="img/minik-cip.png" width="16"/> Elektronik</a></li>
-<li><a href="yazilim.html"><img alt="" height="16" src="img/minik-cip.png" width="16"/> Yazılım</a></li>
-<li><a href="hedefler.html"><img alt="" height="16" src="img/minik-roket.png" width="16"/> Hedeflerim</a></li>
-<li><a href="haberler.html"><img alt="" height="16" src="img/minik-roket.png" width="16"/> Haberler</a></li>
-<li><a class="aktif" href="uyelik.html"><img alt="" height="16" src="img/minik-yildiz.png" width="16"/> Üye Kaydı</a></li>
+<li><a href="index.html"><img class="nav-simge" src="img/nav-home.png" alt="" aria-hidden="true" width="21" height="21"/> Ana Sayfa</a></li>
+<li><a href="hakkimda.html"><img class="nav-simge" src="img/nav-about.png" alt="" aria-hidden="true" width="21" height="21"/> Hakkımda</a></li>
+<li><a href="gunluk.html"><img class="nav-simge" src="img/nav-diary.png" alt="" aria-hidden="true" width="21" height="21"/> Günlük</a></li>
+<li><a href="uydu.html"><img class="nav-simge" src="img/nav-satellite.png" alt="" aria-hidden="true" width="21" height="21"/> Model Uydu</a></li>
+<li><a href="mekanik.html"><img class="nav-simge" src="img/nav-mechanics.png" alt="" aria-hidden="true" width="21" height="21"/> Mekanik</a></li>
+<li><a href="elektronik.html"><img class="nav-simge" src="img/nav-electronics.png" alt="" aria-hidden="true" width="21" height="21"/> Elektronik</a></li>
+<li><a href="yazilim.html"><img class="nav-simge" src="img/nav-software.png" alt="" aria-hidden="true" width="21" height="21"/> Yazılım</a></li>
+<li><a href="hedefler.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Hedeflerim</a></li>
+<li><a href="haberler.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Haberler</a></li>
+<li><a class="aktif" href="uyelik.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Kaydı</a></li>
 </ul>
 </nav>
 </header>
-<hr/>
-<main>
-<h1>SpaceLog Topluluğuna Katıl</h1>
-<p>Uzay, elektronik ve yazılım konularına ilgin varsa bu örnek formu doldurabilirsin.</p>
-<p><strong>Not:</strong> Formu doldurup Devam Et butonuna bastığında ana sayfaya dönersin. Bilgiler henüz kaydedilmez.</p>
-<hr/>
-<form id="uyelik-formu">
-<div class="tablo-kutu">
-<table>
-<tr>
-<th>Bilgi</th>
-<th>Giriş</th>
-</tr>
-<tr>
-<td>Ad</td>
-<td><input name="ad" required="" type="text"/></td>
-</tr>
-<tr>
-<td>Soyad</td>
-<td><input name="soyad" required="" type="text"/></td>
-</tr>
-<tr>
-<td>E-posta</td>
-<td><input name="eposta" required="" type="email"/></td>
-</tr>
-<tr>
-<td>Doğum tarihi</td>
-<td><input name="dogum" required="" type="date"/></td>
-</tr>
-<tr>
-<td>İlgi alanı</td>
-<td><input name="uzay" type="checkbox"/> Uzay <input name="elektronik" type="checkbox"/> Elektronik <input name="yazilim" type="checkbox"/> Yazılım</td>
-</tr>
-<tr>
-<td>En sevdiğin alan</td>
-<td>
-<select name="alan">
-<option>Uzay</option>
-<option>Elektronik</option>
-<option>Yazılım</option>
-<option>Mekanik</option>
-</select>
-</td>
-</tr>
-<tr>
-<td>Kısa mesaj</td>
-<td>
-<textarea cols="32" name="mesaj" rows="3"></textarea>
-</td>
-</tr>
-<tr>
-<td></td>
-<td><input type="submit" value="Devam Et"/></td>
-</tr>
-</table>
+<main class="uyelik-sayfasi uyelik-yeni">
+<section class="uyelik-hero" aria-labelledby="uyelik-baslik">
+  <span class="uyelik-kicker">SPACELOG TOPLULUĞU</span>
+  <h1 id="uyelik-baslik">Haydi Başla, Astronom!</h1>
+  <p>SpaceLog'u keşfet! Uzay, elektronik, yazılım ve mekanik dünyasında kendi yolculuğuna başla. Bilgilerini doldurdukça kişisel SpaceLog kartın da şekillensin.</p>
+</section>
+
+<div class="uyelik-yerlesim">
+  <div class="uyelik-form-panel">
+    <div class="uyelik-ilerleme" aria-label="Form tamamlanma ilerlemesi">
+      <div class="uyelik-ilerleme-ust"><strong>Profilini tamamla</strong><span id="ilerleme-yazi">0 / 4 tamamlandı</span></div>
+      <div class="uyelik-ilerleme-ray" id="ilerleme-cubugu" role="progressbar" aria-label="Tamamlanma yüzdesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="uyelik-ilerleme-dolgu" id="ilerleme-dolgu"></div></div>
+      <p>Ad, soyad, e-posta ve doğum tarihi tamamlandığında ilerleme %100 olur.</p>
+    </div>
+
+    <form id="uyelik-formu" novalidate>
+      <section class="uyelik-adim">
+        <div class="uyelik-adim-baslik"><span class="adim-numara">01</span><div><h2>Temel bilgiler</h2><p>Önce seni biraz tanıyalım.</p></div></div>
+        <div class="uyelik-form-iki">
+          <div class="uyelik-alan">
+            <label for="ad">Ad <span aria-hidden="true">*</span></label>
+            <input id="ad" name="ad" type="text" autocomplete="given-name" maxlength="50" placeholder="Örn. Dilara" required aria-describedby="ad-hata"/>
+            <small class="form-hata" id="ad-hata" aria-live="polite"></small>
+          </div>
+          <div class="uyelik-alan">
+            <label for="soyad">Soyad <span aria-hidden="true">*</span></label>
+            <input id="soyad" name="soyad" type="text" autocomplete="family-name" maxlength="50" placeholder="Örn. İlhan" required aria-describedby="soyad-hata"/>
+            <small class="form-hata" id="soyad-hata" aria-live="polite"></small>
+          </div>
+          <div class="uyelik-alan">
+            <label for="eposta">E-posta <span aria-hidden="true">*</span></label>
+            <input id="eposta" name="eposta" type="email" autocomplete="email" maxlength="100" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" placeholder="ornek@eposta.com" required aria-describedby="eposta-hata"/>
+            <small class="form-hata" id="eposta-hata" aria-live="polite"></small>
+          </div>
+          <div class="uyelik-alan">
+            <label for="dogum">Doğum tarihi <span aria-hidden="true">*</span></label>
+            <input id="dogum" name="dogum" type="date" autocomplete="bday" required aria-describedby="dogum-hata"/>
+            <small class="form-hata" id="dogum-hata" aria-live="polite"></small>
+          </div>
+        </div>
+      </section>
+
+      <section class="uyelik-adim">
+        <div class="uyelik-adim-baslik"><span class="adim-numara">02</span><div><h2>İlgi alanların</h2><p>Hangi mühendislik konuları seni heyecanlandırıyor?</p></div></div>
+        <fieldset class="uyelik-ilgi-grup">
+          <legend>İlgilendiğin alanlar (birden fazla seçebilirsin)</legend>
+          <div class="uyelik-ilgi-secimleri">
+            <label><input name="ilgi" type="checkbox" value="Uzay"/><span>🚀 Uzay</span></label>
+            <label><input name="ilgi" type="checkbox" value="Elektronik"/><span>⚡ Elektronik</span></label>
+            <label><input name="ilgi" type="checkbox" value="Yazılım"/><span>💻 Yazılım</span></label>
+          </div>
+        </fieldset>
+        <div class="uyelik-alan">
+          <label for="alan">En sevdiğin alan</label>
+          <select id="alan" name="alan"><option value="Uzay">Uzay</option><option value="Elektronik">Elektronik</option><option value="Yazılım">Yazılım</option><option value="Mekanik">Mekanik</option></select>
+        </div>
+        <div class="uyelik-alan">
+          <div class="uyelik-label-satir"><label for="mesaj">Kısa mesaj <span class="istege-bagli">(isteğe bağlı)</span></label><small id="mesaj-sayac">0 / 300</small></div>
+          <textarea id="mesaj" name="mesaj" rows="3" maxlength="300" placeholder="Uzay ve teknolojiyle ilgili neler öğrenmek istiyorsun?"></textarea>
+        </div>
+      </section>
+
+      <section class="uyelik-adim">
+        <div class="uyelik-adim-baslik"><span class="adim-numara">03</span><div><h2>Kontrol ve kayıt</h2><p>Bilgilerini son kez gözden geçir.</p></div></div>
+        <div class="uyelik-alt">
+          <button id="kaydet-buton" class="uyelik-kaydet" type="submit">Kaydet</button>
+        </div>
+        <p id="uyelik-sonuc" class="uyelik-sonuc" role="status" aria-live="polite" hidden></p>
+      </section>
+    </form>
+  </div>
+
+  <aside class="uyelik-onizleme" aria-labelledby="onizleme-baslik">
+    <div class="uyelik-onizleme-ust"><span>ÖNİZLEME</span><span class="uyelik-canli-nokta">● Canlı</span></div>
+    <h2 id="onizleme-baslik">SpaceLog Profil Kartın</h2>
+    <p>Formu doldurdukça bu kart otomatik güncellenir.</p>
+    <div class="uyelik-profil-kart">
+      <div class="uyelik-kart-yildiz">✦ &nbsp; SPACELOG &nbsp; ✦</div>
+      <div id="profil-avatar" class="uyelik-avatar" aria-hidden="true">?</div>
+      <strong id="profil-ad">Adın burada görünecek</strong>
+      <span id="profil-alan">Uzay meraklısı</span>
+      <div class="uyelik-kart-ayrac"></div>
+      <small>İLGİ ALANLARIM</small>
+      <div id="profil-ilgiler" class="uyelik-rozetler"><span>Henüz seçim yapılmadı</span></div>
+      <div class="uyelik-kart-alt">KEŞFET · ÖĞREN · ÜRET</div>
+    </div>
+    <div class="uyelik-onizleme-not"><strong>Bilgi:</strong> Bu yalnızca canlı bir önizlemedir. Kaydet butonuna basmadan hiçbir form bilgisi saklanmaz.</div>
+    <p id="onceki-kayit-bilgi" class="uyelik-onceki-kayit" hidden>Bu tarayıcıda daha önce örnek kayıt oluşturulmuş.</p>
+  </aside>
 </div>
-</form>
-<hr/>
+<p class="uyelik-donus"><a href="index.html">← Ana sayfaya dön</a></p>
 </main>
 <footer><p><strong>SpaceLog</strong> | Uzay, teknoloji ve mühendislik yolculuğum</p></footer>
-<script>
-            document.getElementById("uyelik-formu").addEventListener("submit", function(olay) {
-                olay.preventDefault();
-                window.location.href = "index.html";
-            });
-        </script>
+<script src="js/uyelik.js"></script>
 </body>
 </html>
