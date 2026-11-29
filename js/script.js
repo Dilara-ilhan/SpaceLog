@@ -90,9 +90,9 @@ sifirlaButonu.addEventListener("click", function () {
 });
 
 
-// Gerçek görev: 23 Kasım 2026, 11:09 UTC (Türkiye: 14:09).
-// Resmî kaynak: Arianespace, VA271 / Amazon Leo LE-04.
-const resmiFirlatma = new Date("2026-11-23T11:09:00Z");
+// Gerçek görev: 18 Aralık 2026, 00:36 UTC (Türkiye: 03:36).
+// Resmî kaynak: Arianespace, VA272 / Metop-SGB1 (25 Kasım 2026 duyurusu).
+const resmiFirlatma = new Date("2026-12-18T00:36:00Z");
 
 // Tarih alanı kullanıcının bilgisayarının saat diliminde gösterilir.
 const yil = resmiFirlatma.getFullYear();
@@ -104,7 +104,7 @@ tarihAlani.value = yil + "-" + ay + "-" + tarihGun + "T" + yerelSaat + ":" + yer
 
 if (resmiFirlatma > new Date()) {
     hedefTarih = resmiFirlatma;
-    mesaj.textContent = "Ariane 6 – Amazon Leo LE-04 için geri sayım çalışıyor.";
+    mesaj.textContent = "Ariane 6 – Metop-SGB1 için geri sayım çalışıyor.";
     sureyiGoster();
     zamanlayici = setInterval(sureyiGoster, 1000);
 } else {
