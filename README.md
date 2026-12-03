@@ -9,6 +9,20 @@ Drive linkim= https://drive.google.com/drive/u/0/folders/1A6DCX8U1rItWdOhhagDrtt
 2. `index.html` dosyasını tarayıcıda veya Live Server ile açın.
 3. Sayfalar üst menüden gezilebilir; Sunucu kurulumu gerekmez; JavaScript dosyası tarayıcıda çalışır.
 
+## 2. Hafta – CSS ile Tasarım Düzenlemeleri
+
+Bu hafta SpaceLog projesinin HTML ile oluşturulan sayfalarının görsel tasarımı üzerinde çalışıldı.
+
+- CSS kodları `css/stil.css` dosyasında düzenlendi.
+- Sayfalarda arka plan ve yazı renkleri üzerinde çalışıldı.
+- `font-family`, `font-size` ve `color` özellikleriyle metinlerin görünümü düzenlendi.
+- `margin` ve `padding` kullanılarak elemanların iç ve dış boşlukları ayarlandı.
+- `border` ve `border-radius` ile kutuların kenarlıkları düzenlendi.
+- `class` ve `id` seçicileriyle farklı HTML elemanlarına CSS uygulandı.
+- Sayfaların daha düzenli ve okunabilir olması hedeflendi.
+
+Bu haftanın temel amacı CSS'in çalışma mantığını öğrenmek ve ilk hafta oluşturulan HTML sayfalarının tasarımını geliştirmekti.
+
 ## 3. hafta değişiklikleri
 - Tüm sayfalarda `header`, `nav`, `footer` ve Flexbox menü; aktif sayfa bağlantısı.
 - Viewport ayarı, 600px medya sorgusu, dar ekranda tablolar için kaydırma ve resimlerin taşmaması.
