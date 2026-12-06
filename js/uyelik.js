@@ -1,4 +1,3 @@
-// Hafta 5: Form doğrulama, canlı önizleme ve localStorage.
 const form = document.getElementById("uyelik-formu");
 const ad = document.getElementById("ad");
 const soyad = document.getElementById("soyad");
@@ -10,7 +9,6 @@ const sonuc = document.getElementById("uyelik-sonuc");
 const kaydetButonu = document.getElementById("kaydet-buton");
 const zorunluAlanlar = [ad, soyad, eposta, dogum];
 
-// Mesajlar alanın altında görüntülenir.
 function hataGoster(giris, hataAlani, mesaj) {
     document.getElementById(hataAlani).textContent = mesaj;
     if (mesaj !== "") {
@@ -22,7 +20,6 @@ function hataGoster(giris, hataAlani, mesaj) {
     }
 }
 
-// Girilen bilgilerin koşullara uygun olup olmadığını kontrol ediyoruz.
 function alanHatasi(giris) {
     if (giris === ad && ad.value.trim().length < 2) return "Ad en az 2 karakter olmalıdır.";
     if (giris === soyad && soyad.value.trim().length < 2) return "Soyad en az 2 karakter olmalıdır.";
@@ -34,13 +31,11 @@ function alanHatasi(giris) {
     return "";
 }
 
-// Kullanıcı alanı doldurmayı bitirdiğinde hata varsa gösteriyoruz.
 function alaniKontrolEt(giris) {
     const hataId = giris.id + "-hata";
     hataGoster(giris, hataId, alanHatasi(giris));
 }
 
-// Dört zorunlu alanın kaçının geçerli olduğuna bakıyoruz.
 function ilerlemeyiGuncelle() {
     let tamamlanan = 0;
     zorunluAlanlar.forEach(function (giris) {
@@ -52,7 +47,6 @@ function ilerlemeyiGuncelle() {
     document.getElementById("ilerleme-cubugu").setAttribute("aria-valuenow", String(yuzde));
 }
 
-// Profil kartını yazılan bilgilere göre anlık düzenliyoruz.
 function profiliGuncelle() {
     const isim = ad.value.trim();
     const soyisim = soyad.value.trim();
@@ -62,7 +56,7 @@ function profiliGuncelle() {
     document.getElementById("profil-alan").textContent = alan.value + " meraklısı";
 
     const rozetAlani = document.getElementById("profil-ilgiler");
-    rozetAlani.textContent = ""; // Eski önizleme rozetlerini temizliyoruz.
+    rozetAlani.textContent = ""; 
     const secilenler = document.querySelectorAll('input[name="ilgi"]:checked');
     if (secilenler.length === 0) {
         const bilgi = document.createElement("span");
@@ -78,7 +72,6 @@ function profiliGuncelle() {
     document.getElementById("mesaj-sayac").textContent = mesaj.value.length + " / 300";
 }
 
-// Anlık göstergeleri güncelle; hata mesajını alandan ayrılınca göster.
 form.addEventListener("input", function (olay) {
     ilerlemeyiGuncelle();
     profiliGuncelle();
@@ -110,7 +103,6 @@ form.addEventListener("submit", function (olay) {
         return;
     }
 
-    // Kullanıcı Kaydet düğmesine bastığında yalnızca gerekli bilgileri saklıyoruz.
     const ilgiAlanlari = [];
     document.querySelectorAll('input[name="ilgi"]:checked').forEach(function (kutu) {
         ilgiAlanlari.push(kutu.value);
@@ -137,21 +129,12 @@ form.addEventListener("submit", function (olay) {
 
     sonuc.hidden = false;
     sonuc.className = "uyelik-sonuc sonuc-basarili";
-    sonuc.textContent = "Profilin kaydedildi! Ana sayfaya yönlendiriliyorsun...";
+    sonuc.textContent = "Profilin kaydedildi! Üye listesine yönlendiriliyorsun...";
     kaydetButonu.disabled = true;
     setTimeout(function () {
-        window.location.href = "index.html";
+        window.location.href = "uyeler.html";
     }, 3000);
 });
 
-// Kayıtların içeriğini göstermiyoruz; yalnızca önceden kayıt varsa bilgi veriyoruz.
-try {
-    const kayitlar = JSON.parse(localStorage.getItem("spacelog_uyeler") || "[]");
-    if (Array.isArray(kayitlar) && kayitlar.length > 0) {
-        document.getElementById("onceki-kayit-bilgi").hidden = false;
-    }
-} catch (hata) {
-    // Tarayıcının yerel verisi bozuksa formun açılmasını engellemiyoruz.
-}
 ilerlemeyiGuncelle();
 profiliGuncelle();

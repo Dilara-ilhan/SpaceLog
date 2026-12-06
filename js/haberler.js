@@ -1,4 +1,3 @@
-// Hafta 4 - DOM ve click olayı: haber ayrıntılarını açıp kapatma.
 const haberDugmeleri = document.querySelectorAll(".haber-detay-buton");
 
 haberDugmeleri.forEach(function (dugme) {

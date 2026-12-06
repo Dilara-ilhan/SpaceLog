@@ -1,4 +1,3 @@
-// Hafta 4 - Slayttaki beğeni örneğinin SpaceLog'a uyarlanması.
 let begeni = 0;
 let begenildi = false;
 const dugme = document.querySelector("#uydu-begen");

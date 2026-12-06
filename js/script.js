@@ -1,4 +1,3 @@
-// Hafta 4 - DOM, olaylar ve canlı roket geri sayımı
 const tarihAlani = document.getElementById("firlatma-tarihi");
 const baslatButonu = document.getElementById("sayaci-baslat");
 const durdurButonu = document.getElementById("sayaci-durdur");
@@ -64,7 +63,6 @@ durdurButonu.addEventListener("click", function () {
     mesaj.textContent = "Geri sayım durduruldu.";
 });
 
-// Örnek tarih: bilgisayarın yerel saatine göre bir saat sonrası.
 ornekButonu.addEventListener("click", function () {
     const yarinDegilBirSaatSonra = new Date(Date.now() + 60 * 60 * 1000);
     // datetime-local için YYYY-AA-GGTHH:DD biçiminde yerel tarih oluştur.
@@ -90,11 +88,9 @@ sifirlaButonu.addEventListener("click", function () {
 });
 
 
-// Gerçek görev: 18 Aralık 2026, 00:36 UTC (Türkiye: 03:36).
-// Resmî kaynak: Arianespace, VA272 / Metop-SGB1 (25 Kasım 2026 duyurusu).
+
 const resmiFirlatma = new Date("2026-12-18T00:36:00Z");
 
-// Tarih alanı kullanıcının bilgisayarının saat diliminde gösterilir.
 const yil = resmiFirlatma.getFullYear();
 const ay = String(resmiFirlatma.getMonth() + 1).padStart(2, "0");
 const tarihGun = String(resmiFirlatma.getDate()).padStart(2, "0");
