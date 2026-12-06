@@ -1,4 +1,3 @@
-/* Hafta 2 - CSS: Renkler, yazı ayarları ve kutu modeli */
 :root {
     --ana-renk: #14213D;
     --vurgu-renk: #FCA311;
@@ -32,7 +31,7 @@ a:hover {
     color: var(--vurgu-renk);
 }
 
-/* İçerik kutusu - slaytın kutu modeli uygulaması */
+
 main {
     max-width: 960px;
     margin: 24px auto;
@@ -42,7 +41,7 @@ main {
     border-radius: 12px;
 }
 
-/* Tablo - kenarlıklar artık CSS'te */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -63,7 +62,7 @@ tr:nth-child(odd) {
     background-color: var(--zemin);
 }
 
-/* Form elemanları */
+
 input, select, textarea {
     max-width: 400px;
     padding: 8px 10px;
@@ -87,7 +86,7 @@ input[type="button"], input[type="submit"] {
     cursor: pointer;
 }
 
-/* Hafta 3 - Flexbox ile ortak üst menü */
+
 header {
     display: flex;
     align-items: center;
@@ -104,7 +103,7 @@ nav a:hover, nav a.aktif { background-color: var(--vurgu-renk); color: var(--ana
 nav img { vertical-align: middle; }
 footer { text-align: center; font-size: 0.9rem; }
 
-/* Yeni eklenen küçük içerik bölümleri */
+
 .haber-kutu { display: flex; gap: 16px; align-items: flex-start; border-bottom: 1px solid var(--kenar); padding: 12px 0; }
 .haber-kutu img { flex-shrink: 0; }
 .haber-kutu h3 { margin-top: 0; }
@@ -115,7 +114,7 @@ footer { text-align: center; font-size: 0.9rem; }
 .tablo-kutu { overflow-x: auto; }
 main img { max-width: 100%; height: auto; }
 
-/* Hafta 3 - Mobil görünüm (600 piksel ve altı) */
+
 @media (max-width: 600px) {
     header { flex-direction: column; align-items: flex-start; padding: 12px; }
     nav { margin-left: 0; }
@@ -126,8 +125,7 @@ main img { max-width: 100%; height: auto; }
 }
 
 
-/* Hafta 3 ek tasarımı: siyah delik temalı ana sayfa.
-   Diğer sayfaların içerikleri ve açık renkli ana kutuları korunur. */
+
 body { margin: 0; }
 header { border-radius: 0; }
 header .site-adi { white-space: nowrap; letter-spacing: -0.5px; }
@@ -204,7 +202,7 @@ footer { padding: 10px 14px; }
     .ana-sayfa main { margin: 14px 10px; padding: 16px; }
 }
 
-/* Hafta 3: Haber fotoğrafları ve kısa açıklamalar */
+
 .haber-listesi { display: flex; flex-direction: column; gap: 14px; margin: 22px 0; }
 .haber-karti { display: flex; gap: 18px; align-items: flex-start; padding: 16px; border: 1px solid var(--kenar); border-radius: 10px; background-color: #fbfcfe; }
 .haber-gorsel-baglanti { display: block; flex: 0 0 170px; }
@@ -220,7 +218,7 @@ footer { padding: 10px 14px; }
     .haber-karti .haber-fotograf { width: 100%; height: 160px; }
 }
 
-/* Hafta 4 - Canlı geri sayım ve mobil görünüm kontrolü */
+
 .geri-sayim { padding: 26px 16px; background: #111116; color: #f6f2ee; }
 .geri-sayim-icerik { max-width: 960px; margin: 0 auto; }
 .geri-sayim h2 { color: #fff; margin: 8px 0; }
@@ -242,7 +240,6 @@ footer { padding: 10px 14px; }
     .geri-sayim-degerler div { flex-basis: 42%; }
 }
 
-/* Hafta 4: ikincil sayaç butonları */
 #ornek-tarih, #sayaci-durdur, #sayaci-sifirla {
     background-color: transparent;
     color: #f5d4b4;
@@ -251,7 +248,6 @@ footer { padding: 10px 14px; }
     background-color: #40302a;
 }
 
-/* Hafta 4 - Koyu içerik sayfaları ve fotoğraflı çalışma blokları */
 .ic-sayfa-koyu {background:#0b0d13;color:#e7e9f0;}
 .ic-sayfa-koyu header {background:#101522;border-bottom:1px solid #2c3444;}
 .ic-sayfa-koyu main {background:#151b28;color:#e7e9f0;border-color:#354055;max-width:1080px;}
@@ -277,7 +273,8 @@ footer { padding: 10px 14px; }
 .uydu-hero h2 {font-size:1.7rem;margin:8px 0;}
 #uydu-begen,.haber-detay-buton {background:#f0a449;color:#121826;border:0;border-radius:9px;padding:10px 16px;font:inherit;cursor:pointer;font-weight:bold;}
 #uydu-begeni-sayisi {margin-left:10px;font-weight:bold;}
-/* Haberler: solda fotoğraf, sağda kısa yazı, butonla açılan detay */
+
+
 .haber-yeni-listesi {gap:18px;}
 .haber-yeni-kart {background:#202a3b;border:1px solid #3f4a60;border-radius:16px;padding:0;overflow:hidden;align-items:stretch;gap:0;}
 .haber-yeni-kart>.haber-fotograf {width:36%;max-width:360px;height:240px;max-height:none;object-fit:cover;border-radius:0;flex-shrink:0;}
@@ -290,7 +287,7 @@ footer { padding: 10px 14px; }
 .haber-detay a {color:#ffb968;}
 .haber-detay small {color:#adb8c9;}
 .haber-detay-buton {margin-top:10px;}
-/* Ana sayfa: yeni içerik kartları */
+
 .yeni-hafta-bolumu {padding:18px 0 25px;}
 .bolum-ust>h2 {margin:6px 0 8px;}
 .mini-kartlar {display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;}
@@ -314,7 +311,6 @@ footer { padding: 10px 14px; }
 }
 
 
-/* Hafta 4 - Kişisel Günlük: bütün anılar fotoğraf solda, yazı sağda kartlar */
 .gunluk-ana .gunluk-giris {margin-bottom:24px;}
 .gunluk-ana .yeni-gunlukler {margin:30px 0 42px;}
 .gunluk-ana .yeni-gunlukler>h2 {margin:0 0 6px;}
@@ -330,10 +326,8 @@ footer { padding: 10px 14px; }
   .gunluk-ana .gunluk-karti-metin {align-self:stretch;}
 }
 
-/* Son küçük düzenleme: 2. günlük fotoğraf hizası */
 .gunluk-odak-foto { object-position: center 24%; }
 
-/* Hafta 5: Üyelik formu - doğrulama mesajları ve tarayıcıya kayıt */
 .uyelik-sayfasi {max-width:960px;}
 .uyelik-sayfasi .uyelik-bilgi {
     background:#202b3e;
@@ -380,7 +374,6 @@ footer { padding: 10px 14px; }
 }
 
 
-/* Hafta 5 - Geliştirilmiş form görünümü ve canlı profil kartı */
 .ic-sayfa-koyu main.uyelik-yeni {max-width:1160px;background:transparent;border:0;padding:10px 24px 40px;}
 .uyelik-yeni h1,.uyelik-yeni h2,.uyelik-yeni p {overflow-wrap:anywhere;}
 .uyelik-hero {background:linear-gradient(115deg,#19263b,#101623 65%,#30251d);border:1px solid #34455d;border-radius:18px;padding:30px 34px;margin:20px 0 24px;}
@@ -452,11 +445,9 @@ footer { padding: 10px 14px; }
   .uyelik-hero-etiketler span {font-size:.75rem;}
 }
 
-/* Hafta 5 - Kısa kayıt bilgilendirmesi */
 .uyelik-kisa-bilgi {color:#b9c7da;font-size:.82rem;line-height:1.55;margin:10px 0 0;}
 
 
-/* Uzay temalı üst menü simgeleri: iki çizim şeridinden hazırlanmıştır. */
 header { flex-wrap: wrap; }
 header nav { flex: 1 1 auto; min-width: 0; }
 header nav ul { align-items: center; }
@@ -491,8 +482,6 @@ header nav a.aktif .nav-simge { filter: brightness(0); }
 }
 
 
-/* Hafta 5 - Ana sayfa içerik alanı renk yenilemesi */
-/* Yalnızca ana sayfanın main bölümü etkilenir; diğer sayfalar aynı kalır. */
 .ana-sayfa main {
     background: linear-gradient(155deg, #172338 0%, #121b2d 52%, #101725 100%);
     color: #dce5f4;
@@ -567,4 +556,102 @@ header nav a.aktif .nav-simge { filter: brightness(0); }
 @media (max-width: 600px) {
     .ana-sayfa main { padding: 20px 16px; border-radius: 15px; }
     .ana-sayfa main > h2:first-child { font-size: 1.55rem; }
+}
+
+
+
+.ic-sayfa-koyu main.uye-yonetimi {max-width:1160px;background:transparent;border:0;padding:10px 24px 42px;color:#eaf0f9;}
+.uye-hero {background:linear-gradient(115deg,#19263b,#101623 65%,#30251d);border:1px solid #34455d;border-radius:18px;padding:29px 34px;margin:20px 0 24px;}
+.uye-hero h1 {font-size:clamp(1.7rem,3.5vw,2.5rem);margin:12px 0;}
+.uye-hero>p {max-width:760px;color:#c7d2e3;line-height:1.6;}
+.uye-hero-alt {display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:20px;}
+.uye-sayi {display:inline-flex;background:#27384c;color:#ffd5a4;border:1px solid #5e5861;border-radius:25px;padding:8px 15px;font-weight:bold;}
+.uye-yeni-baglanti,.uye-ust-baglanti a {display:inline-flex;align-items:center;justify-content:center;background:#eaa14d;color:#192235!important;border-radius:10px;padding:11px 17px;font-weight:bold;text-decoration:none;}
+.uye-yeni-baglanti:hover,.uye-ust-baglanti a:hover {background:#f5bd76;}
+.uye-ust-baglanti {margin:-5px 0 19px;}
+.uye-liste-panel,.uye-duzenle-panel {background:#1c2638;border:1px solid #35455d;border-radius:18px;padding:24px;margin:0 0 24px;}
+.uye-liste-ust {display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;}
+.uye-liste-ust h2,.uye-duzenle-ust h2 {font-size:1.35rem;margin:0 0 7px;}
+.uye-liste-ust p {color:#b7c5d8;font-size:.91rem;margin:0;}
+.uye-ara-alan {min-width:min(100%,270px);flex:0 1 320px;}
+.uye-ara-alan label {display:block;margin-bottom:7px;font-weight:bold;font-size:.86rem;}
+.uye-ara-alan input {display:block;width:100%;border:2px solid #52627a;border-radius:9px;background:#f5f7fb;color:#182334;padding:11px 12px;font:inherit;}
+.uye-ara-alan input:focus {outline:2px solid #f6b567;outline-offset:1px;}
+.uye-bilgi-notu {background:#24334a;border:1px solid #41536d;border-radius:10px;padding:12px 14px;color:#c8d5e6;font-size:.84rem;line-height:1.5;margin:19px 0 23px;}
+.uye-kartlar {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;}
+.uye-kart {display:flex;flex-direction:column;gap:14px;background:linear-gradient(150deg,#24334a,#1a273d);border:1px solid #41536b;border-radius:14px;padding:19px;min-width:0;}
+.uye-kart-ust {display:flex;align-items:center;gap:12px;min-width:0;}
+.uye-kart-avatar {width:52px;height:52px;flex:0 0 52px;background:linear-gradient(135deg,#e2a05c,#f1ca8c);color:#243148;border-radius:50%;display:grid;place-items:center;font-size:1.3rem;font-weight:800;}
+.uye-kart-kimlik {min-width:0;}
+.uye-kart-kimlik h3 {font-size:1.07rem;margin:0 0 5px;color:#fff;overflow-wrap:anywhere;}
+.uye-kart-kimlik p {font-size:.88rem;margin:0;color:#bbcae0;overflow-wrap:anywhere;}
+.uye-kart-alan {font-size:.9rem;color:#d1dfef;margin:0;}
+.uye-kart-rozetler {display:flex;flex-wrap:wrap;gap:7px;min-height:25px;}
+.uye-kart-rozet {font-size:.77rem;padding:5px 9px;border-radius:25px;border:1px solid #80664b;background:#352e2c;color:#ffe0b6;}
+.uye-kart-islemler {display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:3px;}
+.uye-ikincil-buton,.uye-sil-buton {font:inherit;font-size:.9rem;font-weight:bold;border-radius:9px;border:1px solid #657894;padding:9px 15px;cursor:pointer;min-height:40px;}
+.uye-ikincil-buton {background:#293a52;color:#f1f5fb;}
+.uye-ikincil-buton:hover {background:#354e6c;}
+.uye-sil-buton {background:#432833;border-color:#a65c6b;color:#ffdbdf;}
+.uye-sil-buton:hover {background:#66333f;}
+.uye-bos-durum {grid-column:1/-1;background:#24334b;border:1px dashed #5d7189;border-radius:13px;text-align:center;padding:34px 22px;color:#dae5f5;line-height:1.6;}
+.uye-islem-sonuc {padding:13px 16px;margin:15px 0;border-radius:9px;font-weight:bold;}
+.uye-islem-sonuc.sonuc-basarili {background:#18382f;color:#bdf3d8;border:1px solid #3e886d;}
+.uye-islem-sonuc.sonuc-hata {background:#411f2b;color:#ffd0d0;border:1px solid #aa5668;}
+.uye-duzenle-ust {display:flex;align-items:flex-start;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:22px;}
+.uye-duzenle-ust h2 {margin-top:6px;}
+.uye-duzenle-panel .uyelik-ilgi-grup {margin-top:2px;}
+.uye-duzenle-hata {padding:10px 13px;border-radius:9px;background:#411f2b;color:#ffd0d0;border:1px solid #aa5668;}
+.uye-form-butonlar {display:flex;gap:10px;flex-wrap:wrap;margin-top:21px;}
+.uye-yonetimi .uyelik-donus a {color:#f8c28d;}
+.uye-yonetimi button:focus-visible,.uye-yeni-baglanti:focus-visible,.uye-ust-baglanti a:focus-visible {outline:3px solid #f8cc8e;outline-offset:3px;}
+@media (max-width:900px) {.uye-kartlar {grid-template-columns:1fr;}}
+@media (max-width:600px) {
+  .ic-sayfa-koyu main.uye-yonetimi {padding:0 12px 24px;}
+  .uye-hero {padding:23px 18px;}
+  .uye-liste-panel,.uye-duzenle-panel {padding:19px 16px;}
+  .uye-ara-alan {flex:1 1 100%;}
+  .uye-kart {padding:16px;}
+  .uye-kart-islemler button,.uye-form-butonlar button {flex:1 1 auto;}
+  .uye-duzenle-panel .uyelik-form-iki {grid-template-columns:1fr;gap:0;}
+}
+
+
+.mekanik-not {color:#c4cfde;margin:4px 0 18px;}
+.resimli-blok>img {height:240px;}
+
+.ic-sayfa-koyu main.tarih-sayfasi,
+.ic-sayfa-koyu main.quiz-sayfasi {max-width:1100px;background:transparent;border:0;padding:10px 24px 42px;color:#eaf0f9;}
+.tarih-hero,.quiz-hero {background:linear-gradient(115deg,#19263b,#101623 65%,#30251d);border:1px solid #34455d;border-radius:18px;padding:29px 34px;margin:20px 0 24px;}
+.tarih-hero h1,.quiz-hero h1 {font-size:clamp(1.7rem,3.5vw,2.5rem);margin:12px 0;}
+.tarih-hero p,.quiz-hero p {max-width:760px;color:#c7d2e3;line-height:1.6;}
+.tarih-bugun-bilgi {display:inline-flex;align-items:center;gap:10px;background:#27384c;color:#ffd5a4;border:1px solid #5e5861;border-radius:25px;padding:8px 15px;font-weight:bold;}
+.tarih-panel {background:#1c2638;border:1px solid #35455d;border-radius:18px;padding:24px;margin:0 0 24px;}
+.tarih-panel-ust h2 {margin:0 0 7px;}
+.tarih-panel-ust p {margin:0;color:#b7c5d8;font-size:.91rem;}
+.tarih-kartlar {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:18px;}
+.tarih-kart {background:linear-gradient(150deg,#24334a,#1a273d);border:1px solid #41536b;border-radius:14px;padding:19px;}
+.tarih-kart h3 {margin:10px 0 8px;color:#fff;}
+.tarih-kart p {margin:0;color:#d1dfef;line-height:1.65;}
+.tarih-etiket {display:inline-flex;background:#352e2c;color:#ffe0b6;border:1px solid #80664b;border-radius:20px;padding:5px 10px;font-size:.8rem;font-weight:bold;}
+.tarih-bos {background:#24334b;border:1px dashed #5d7189;border-radius:13px;padding:22px;color:#dae5f5;line-height:1.6;grid-column:1/-1;}
+.quiz-form {display:grid;gap:18px;}
+.quiz-soru {background:#1c2638;border:1px solid #35455d;border-radius:18px;padding:20px;}
+.quiz-soru legend {padding:0 8px;color:#fff;font-weight:bold;}
+.quiz-soru label {display:block;background:#26354a;border:1px solid #41536d;border-radius:10px;padding:12px 14px;margin-top:10px;cursor:pointer;color:#e4ecf8;}
+.quiz-soru input {margin-right:10px;}
+.quiz-soru label:hover {border-color:#f5b36b;}
+.quiz-butonlar {display:flex;gap:12px;flex-wrap:wrap;}
+.quiz-sonuc {padding:14px 16px;border-radius:10px;font-weight:bold;}
+.quiz-sonuc.sonuc-basarili {background:#18382f;color:#bdf3d8;border:1px solid #3e886d;}
+.quiz-sonuc.sonuc-hata {background:#411f2b;color:#ffd0d0;border:1px solid #aa5668;}
+@media (max-width:900px) {
+  .tarih-kartlar {grid-template-columns:1fr;}
+}
+@media (max-width:600px) {
+  .ic-sayfa-koyu main.tarih-sayfasi,
+  .ic-sayfa-koyu main.quiz-sayfasi {padding:0 12px 24px;}
+  .tarih-hero,.quiz-hero,.tarih-panel,.quiz-soru {padding:20px 16px;}
+  .resimli-blok>img {height:215px;}
+  .quiz-butonlar button {flex:1 1 auto;}
 }
