@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SpaceLog | Kayıtlı Üyeler</title>
+<link href="css/stil.css" rel="stylesheet"/>
+</head>
+<body class="ic-sayfa-koyu">
+<header>
+<h2 class="site-adi">SpaceLog</h2>
+<nav aria-label="Ana menü">
+<ul>
+<li><a href="index.html"><img class="nav-simge" src="img/nav-home.png" alt="" aria-hidden="true" width="21" height="21"/> Ana Sayfa</a></li>
+<li><a href="hakkimda.html"><img class="nav-simge" src="img/nav-about.png" alt="" aria-hidden="true" width="21" height="21"/> Hakkımda</a></li>
+<li><a href="gunluk.html"><img class="nav-simge" src="img/nav-diary.png" alt="" aria-hidden="true" width="21" height="21"/> Günlük</a></li>
+<li><a href="uydu.html"><img class="nav-simge" src="img/nav-satellite.png" alt="" aria-hidden="true" width="21" height="21"/> Model Uydu</a></li>
+<li><a href="mekanik.html"><img class="nav-simge" src="img/nav-mechanics.png" alt="" aria-hidden="true" width="21" height="21"/> Mekanik</a></li>
+<li><a href="elektronik.html"><img class="nav-simge" src="img/nav-electronics.png" alt="" aria-hidden="true" width="21" height="21"/> Elektronik</a></li>
+<li><a href="yazilim.html"><img class="nav-simge" src="img/nav-software.png" alt="" aria-hidden="true" width="21" height="21"/> Yazılım</a></li>
+<li><a href="hedefler.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Hedeflerim</a></li>
+<li><a href="haberler.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Haberler</a></li>
+<li><a href="uyelik.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Kaydı</a></li>
+<li><a class="aktif" href="uyeler.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Listesi</a></li>
+<li><a href="tarihte-bugun.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Tarihte Bugün</a></li>
+<li><a href="quiz.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Uzay Quiz</a></li>
+</ul>
+</nav>
+</header>
+<main class="uye-yonetimi">
+  <section class="uye-hero" aria-labelledby="uye-baslik">
+    <span class="uyelik-kicker">SPACELOG · 6. HAFTA</span>
+    <h1 id="uye-baslik">Kayıtlı Üyeler</h1>
+    <p>Üyeleri görüntüle, bilgilerini düzenle veya artık gerekli olmayan kayıtları sil. Bu sayfa, 5. haftadaki form ile aynı yerel kayıtları kullanır.</p>
+    <div class="uye-hero-alt">
+      <span class="uye-sayi" id="uye-sayi" aria-live="polite">0 kayıt</span>
+      <a class="uye-yeni-baglanti" href="uyelik.html">+ Yeni Üye Ekle</a>
+    </div>
+  </section>
+
+  <section class="uye-liste-panel" aria-labelledby="uye-liste-baslik">
+    <div class="uye-liste-ust">
+      <div>
+        <h2 id="uye-liste-baslik">Üye Listesi</h2>
+        <p>Kayıtları ad, soyad veya e-postaya göre bulabilirsin.</p>
+      </div>
+      <div class="uye-ara-alan">
+        <label for="uye-arama">Üyelerde ara</label>
+        <input id="uye-arama" type="search" placeholder="Ad, soyad veya e-posta" autocomplete="off"/>
+      </div>
+    </div>
+    <p class="uye-bilgi-notu">Bu kayıtlar yalnızca bu tarayıcıda saklanır. Başka cihazlarda görünmez ve gerçek bir çevrimiçi üyelik sistemi değildir.</p>
+    <p class="uye-islem-sonuc" id="uye-islem-sonuc" role="status" aria-live="polite" hidden></p>
+    <div id="uye-liste" class="uye-kartlar" aria-live="polite"></div>
+  </section>
+
+  <section class="uye-duzenle-panel" id="uye-duzenle-panel" aria-labelledby="uye-duzenle-baslik" hidden>
+    <div class="uye-duzenle-ust">
+      <div>
+        <span class="uyelik-kicker">KAYIT GÜNCELLEME</span>
+        <h2 id="uye-duzenle-baslik">Üye Bilgilerini Düzenle</h2>
+      </div>
+      <button id="uye-duzenle-kapat" class="uye-ikincil-buton" type="button">Kapat</button>
+    </div>
+    <form id="uye-duzenle-formu" novalidate>
+      <div class="uyelik-form-iki">
+        <div class="uyelik-alan">
+          <label for="duzenle-ad">Ad *</label>
+          <input id="duzenle-ad" type="text" maxlength="50" required autocomplete="given-name"/>
+        </div>
+        <div class="uyelik-alan">
+          <label for="duzenle-soyad">Soyad *</label>
+          <input id="duzenle-soyad" type="text" maxlength="50" required autocomplete="family-name"/>
+        </div>
+        <div class="uyelik-alan">
+          <label for="duzenle-eposta">E-posta *</label>
+          <input id="duzenle-eposta" type="email" maxlength="100" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required autocomplete="email"/>
+        </div>
+        <div class="uyelik-alan">
+          <label for="duzenle-alan">En sevdiğin alan</label>
+          <select id="duzenle-alan"><option value="Uzay">Uzay</option><option value="Elektronik">Elektronik</option><option value="Yazılım">Yazılım</option><option value="Mekanik">Mekanik</option><option value="Haberleşme">Haberleşme</option></select>
+        </div>
+      </div>
+      <fieldset class="uyelik-ilgi-grup">
+        <legend>İlgi alanların</legend>
+        <div class="uyelik-ilgi-secimleri">
+          <label><input type="checkbox" name="duzenle-ilgi" value="Uzay"/><span>🚀 Uzay</span></label>
+          <label><input type="checkbox" name="duzenle-ilgi" value="Elektronik"/><span>⚡ Elektronik</span></label>
+          <label><input type="checkbox" name="duzenle-ilgi" value="Yazılım"/><span>💻 Yazılım</span></label>
+          <label><input type="checkbox" name="duzenle-ilgi" value="Haberleşme"/><span>📡 Haberleşme</span></label>
+          <label><input type="checkbox" name="duzenle-ilgi" value="Mekanik"/><span>⚙️ Mekanik</span></label>
+        </div>
+      </fieldset>
+      <p id="uye-duzenle-hata" class="uye-duzenle-hata" role="alert" hidden></p>
+      <div class="uye-form-butonlar">
+        <button class="uyelik-kaydet" type="submit">Değişiklikleri Kaydet</button>
+        <button class="uye-ikincil-buton" type="button" id="uye-duzenle-iptal">İptal</button>
+      </div>
+    </form>
+  </section>
+  <p class="uyelik-donus"><a href="uyelik.html">← Üye kayıt formuna dön</a></p>
+</main>
+<footer><p><strong>SpaceLog</strong> | Uzay, teknoloji ve mühendislik yolculuğum</p></footer>
+<script src="js/uyeler.js"></script>
+</body>
+</html>

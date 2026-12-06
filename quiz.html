@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SpaceLog | Uzay Quiz</title>
+<link href="css/stil.css" rel="stylesheet"/>
+</head>
+<body class="ic-sayfa-koyu">
+<header>
+<h2 class="site-adi">SpaceLog</h2>
+<nav aria-label="Ana menü">
+<ul>
+<li><a href="index.html"><img class="nav-simge" src="img/nav-home.png" alt="" aria-hidden="true" width="21" height="21"/> Ana Sayfa</a></li>
+<li><a href="hakkimda.html"><img class="nav-simge" src="img/nav-about.png" alt="" aria-hidden="true" width="21" height="21"/> Hakkımda</a></li>
+<li><a href="gunluk.html"><img class="nav-simge" src="img/nav-diary.png" alt="" aria-hidden="true" width="21" height="21"/> Günlük</a></li>
+<li><a href="uydu.html"><img class="nav-simge" src="img/nav-satellite.png" alt="" aria-hidden="true" width="21" height="21"/> Model Uydu</a></li>
+<li><a href="mekanik.html"><img class="nav-simge" src="img/nav-mechanics.png" alt="" aria-hidden="true" width="21" height="21"/> Mekanik</a></li>
+<li><a href="elektronik.html"><img class="nav-simge" src="img/nav-electronics.png" alt="" aria-hidden="true" width="21" height="21"/> Elektronik</a></li>
+<li><a href="yazilim.html"><img class="nav-simge" src="img/nav-software.png" alt="" aria-hidden="true" width="21" height="21"/> Yazılım</a></li>
+<li><a href="hedefler.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Hedeflerim</a></li>
+<li><a href="haberler.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Haberler</a></li>
+<li><a href="uyelik.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Kaydı</a></li>
+<li><a href="uyeler.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Listesi</a></li>
+<li><a href="tarihte-bugun.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Tarihte Bugün</a></li>
+<li><a class="aktif" href="quiz.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Uzay Quiz</a></li>
+</ul>
+</nav>
+</header>
+<main class="quiz-sayfasi">
+<section class="quiz-hero" aria-labelledby="quiz-baslik">
+<span class="uyelik-kicker">SPACELOG · BİLGİ TESTİ</span>
+<h1 id="quiz-baslik">Uzay Quiz</h1>
+<p>Bu mini quiz 5 sorudan oluşur. Soruları işaretle ve Puanımı Hesapla butonuna bas. Her doğru cevap 20 puan; toplam 100 puan. Kaydedilen puan yoktur.</p>
+</section>
+
+<form id="uzay-quiz" class="quiz-form">
+  <fieldset class="quiz-soru">
+    <legend>1) Uzaya çıkan ilk insan kimdir?</legend>
+    <label><input type="radio" name="soru1" value="A"> Neil Armstrong</label>
+    <label><input type="radio" name="soru1" value="B"> Yuri Gagarin</label>
+    <label><input type="radio" name="soru1" value="C"> John Glenn</label>
+  </fieldset>
+
+  <fieldset class="quiz-soru">
+    <legend>2) İlk yapay uydu hangisidir?</legend>
+    <label><input type="radio" name="soru2" value="A"> Sputnik 1</label>
+    <label><input type="radio" name="soru2" value="B"> Voyager 1</label>
+    <label><input type="radio" name="soru2" value="C"> Hubble</label>
+  </fieldset>
+
+  <fieldset class="quiz-soru">
+    <legend>3) Apollo 11 Ay'a hangi yılda indi?</legend>
+    <label><input type="radio" name="soru3" value="A"> 1965</label>
+    <label><input type="radio" name="soru3" value="B"> 1969</label>
+    <label><input type="radio" name="soru3" value="C"> 1972</label>
+  </fieldset>
+
+  <fieldset class="quiz-soru">
+    <legend>4) Mars'ta uçuş yapan helikopterin adı nedir?</legend>
+    <label><input type="radio" name="soru4" value="A"> Discovery</label>
+    <label><input type="radio" name="soru4" value="B"> Dragonfly</label>
+    <label><input type="radio" name="soru4" value="C"> Ingenuity</label>
+  </fieldset>
+
+  <fieldset class="quiz-soru">
+    <legend>5) James Webb Uzay Teleskobu'nun kısaltması hangisidir?</legend>
+    <label><input type="radio" name="soru5" value="A"> ISS</label>
+    <label><input type="radio" name="soru5" value="B"> JWST</label>
+    <label><input type="radio" name="soru5" value="C"> ESA</label>
+  </fieldset>
+
+  <div class="quiz-butonlar">
+    <button type="submit" class="uyelik-kaydet">Puanımı Hesapla</button>
+    <button type="button" id="quiz-sifirla" class="uye-ikincil-buton">Sıfırla</button>
+  </div>
+  <p id="quiz-sonuc" class="quiz-sonuc" hidden aria-live="polite"></p>
+</form>
+<p class="uyelik-donus"><a href="index.html">← Ana sayfaya dön</a></p>
+</main>
+<footer><p><strong>SpaceLog</strong> | Uzay, teknoloji ve mühendislik yolculuğum</p></footer>
+<script src="js/quiz.js"></script>
+</body>
+</html>

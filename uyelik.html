@@ -21,6 +21,9 @@
 <li><a href="hedefler.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Hedeflerim</a></li>
 <li><a href="haberler.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Haberler</a></li>
 <li><a class="aktif" href="uyelik.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Kaydı</a></li>
+<li><a href="uyeler.html"><img class="nav-simge" src="img/nav-membership.png" alt="" aria-hidden="true" width="21" height="21"/> Üye Listesi</a></li>
+<li><a href="tarihte-bugun.html"><img class="nav-simge" src="img/nav-news.png" alt="" aria-hidden="true" width="21" height="21"/> Tarihte Bugün</a></li>
+<li><a href="quiz.html"><img class="nav-simge" src="img/nav-goals.png" alt="" aria-hidden="true" width="21" height="21"/> Uzay Quiz</a></li>
 </ul>
 </nav>
 </header>
@@ -31,6 +34,7 @@
   <p>SpaceLog'u keşfet! Uzay, elektronik, yazılım ve mekanik dünyasında kendi yolculuğuna başla. Bilgilerini doldurdukça kişisel SpaceLog kartın da şekillensin.</p>
 </section>
 
+<p class="uye-ust-baglanti"><a href="uyeler.html">Kayıtlı üyeleri görüntüle ve yönet →</a></p>
 <div class="uyelik-yerlesim">
   <div class="uyelik-form-panel">
     <div class="uyelik-ilerleme" aria-label="Form tamamlanma ilerlemesi">
@@ -74,11 +78,13 @@
             <label><input name="ilgi" type="checkbox" value="Uzay"/><span>🚀 Uzay</span></label>
             <label><input name="ilgi" type="checkbox" value="Elektronik"/><span>⚡ Elektronik</span></label>
             <label><input name="ilgi" type="checkbox" value="Yazılım"/><span>💻 Yazılım</span></label>
+            <label><input name="ilgi" type="checkbox" value="Haberleşme"/><span>📡 Haberleşme</span></label>
+            <label><input name="ilgi" type="checkbox" value="Mekanik"/><span>⚙️ Mekanik</span></label>
           </div>
         </fieldset>
         <div class="uyelik-alan">
           <label for="alan">En sevdiğin alan</label>
-          <select id="alan" name="alan"><option value="Uzay">Uzay</option><option value="Elektronik">Elektronik</option><option value="Yazılım">Yazılım</option><option value="Mekanik">Mekanik</option></select>
+          <select id="alan" name="alan"><option value="Uzay">Uzay</option><option value="Elektronik">Elektronik</option><option value="Yazılım">Yazılım</option><option value="Mekanik">Mekanik</option><option value="Haberleşme">Haberleşme</option></select>
         </div>
         <div class="uyelik-alan">
           <div class="uyelik-label-satir"><label for="mesaj">Kısa mesaj <span class="istege-bagli">(isteğe bağlı)</span></label><small id="mesaj-sayac">0 / 300</small></div>
@@ -110,8 +116,6 @@
       <div id="profil-ilgiler" class="uyelik-rozetler"><span>Henüz seçim yapılmadı</span></div>
       <div class="uyelik-kart-alt">KEŞFET · ÖĞREN · ÜRET</div>
     </div>
-    <div class="uyelik-onizleme-not"><strong>Bilgi:</strong> Bu yalnızca canlı bir önizlemedir. Kaydet butonuna basmadan hiçbir form bilgisi saklanmaz.</div>
-    <p id="onceki-kayit-bilgi" class="uyelik-onceki-kayit" hidden>Bu tarayıcıda daha önce örnek kayıt oluşturulmuş.</p>
   </aside>
 </div>
 <p class="uyelik-donus"><a href="index.html">← Ana sayfaya dön</a></p>
