@@ -1,158 +1,396 @@
-# SpaceLog – Hafta 5
+# SpaceLog – Haftalık Proje Gelişimi (1–6. Hafta)
 
-Ankara Üniversitesi BLM2537 dersi için kişisel HTML/CSS/JavaScript web sitesi.
+Ankara Üniversitesi BLM2537 Ağ Tabanlı Programlamaya Giriş dersi için geliştirdiğim kişisel HTML, CSS ve JavaScript web sitesi.
 
-Drive linkim= https://drive.google.com/drive/u/0/folders/1A6DCX8U1rItWdOhhagDrttjvvf1w4lDO
+**Google Drive klasörüm:**  
+https://drive.google.com/drive/u/0/folders/1A6DCX8U1rItWdOhhagDrttjvvf1w4lDO
 
-## Açılış
-1. Bu klasörü VS Code ile açın.
-2. `index.html` dosyasını tarayıcıda veya Live Server ile açın.
-3. Sayfalar üst menüden gezilebilir; Sunucu kurulumu gerekmez; JavaScript dosyası tarayıcıda çalışır.
+## Projeyi Çalıştırma
+
+1. Proje klasörünü Visual Studio Code ile açın.
+2. `index.html` dosyasını tarayıcıda veya Live Server ile çalıştırın.
+3. Sayfalar arasında üst menü üzerinden geçiş yapılabilir.
+4. Proje tarayıcı tabanlıdır ve sunucu kurulumu gerektirmez.
+
+---
+
+## 1. Hafta – HTML ile Temel Site Yapısı
+
+İlk hafta SpaceLog web sitesinin temel HTML sayfalarını oluşturdum.
+
+- `index.html` ana sayfasını hazırladım.
+- Hakkımda, Günlük, Model Uydu, Mekanik, Elektronik, Yazılım, Hedeflerim ve Haberler sayfalarını oluşturdum.
+- Sayfalar arasında geçiş yapmak için `a` etiketi ve `href` özelliğini kullandım.
+- Başlıklar, paragraflar, listeler, tablolar ve görseller ekledim.
+- HTML etiketlerini kullanarak içerikleri bölümlere ayırdım.
+- Üye kayıt formunun ilk HTML yapısını oluşturdum.
+- Harici `css/stil.css` dosyasını bağlayarak CSS için altyapı hazırladım.
+
+Bu haftaki amacım HTML'in temel yapısını öğrenmek ve farklı sayfalardan oluşan bir web sitesi hazırlamaktı.
+
+---
 
 ## 2. Hafta – CSS ile Tasarım Düzenlemeleri
 
-Bu hafta SpaceLog projesinin HTML ile oluşturulan sayfalarının görsel tasarımı üzerinde çalışıldı.
+Bu hafta SpaceLog projesinin HTML ile oluşturulan sayfalarının görsel tasarımı üzerinde çalıştım.
 
-- CSS kodları `css/stil.css` dosyasında düzenlendi.
-- Sayfalarda arka plan ve yazı renkleri üzerinde çalışıldı.
-- `font-family`, `font-size` ve `color` özellikleriyle metinlerin görünümü düzenlendi.
-- `margin` ve `padding` kullanılarak elemanların iç ve dış boşlukları ayarlandı.
-- `border` ve `border-radius` ile kutuların kenarlıkları düzenlendi.
-- `class` ve `id` seçicileriyle farklı HTML elemanlarına CSS uygulandı.
-- Sayfaların daha düzenli ve okunabilir olması hedeflendi.
+- CSS kodlarını `css/stil.css` dosyasında düzenledim.
+- Sayfalarda arka plan ve yazı renklerini değiştirdim.
+- `font-family`, `font-size` ve `color` özellikleriyle yazıların görünümünü düzenledim.
+- `margin` ve `padding` kullanarak elemanların iç ve dış boşluklarını ayarladım.
+- `border` ve `border-radius` ile kutuların kenarlıklarını düzenledim.
+- `class` ve `id` seçicileriyle farklı HTML elemanlarına CSS uyguladım.
+- Sayfaların daha düzenli ve okunabilir görünmesini sağladım.
 
-Bu haftanın temel amacı CSS'in çalışma mantığını öğrenmek ve ilk hafta oluşturulan HTML sayfalarının tasarımını geliştirmekti.
+Bu haftanın temel amacı CSS'in çalışma mantığını öğrenmek ve HTML ile hazırladığım sayfaların tasarımını geliştirmekti.
 
-## 3. hafta değişiklikleri
-- Tüm sayfalarda `header`, `nav`, `footer` ve Flexbox menü; aktif sayfa bağlantısı.
-- Viewport ayarı, 600px medya sorgusu, dar ekranda tablolar için kaydırma ve resimlerin taşmaması.
-- Ana sayfaya **Son Eklediklerim** bölümü.
-- Haberler sayfasına resmi NASA/ESA kaynaklı üç kısa haber ve mevcut site simgeleri.
-- Elektronik sayfasına LED-direnç örneği ve KiCad öğrenme notu.
-- Mekanik sayfasına iki küçük çalışma notu (fotoğraf yerine mevcut simgeler).
+---
 
-Önceki yazılar, görseller, sayfalar ve form korunmuştur. Üyelik formu henüz kayıt yapmaz. Otomatik haber güncelleme yoktur; JavaScript 4. haftada geri sayım ve DOM işlemleri için eklenmiştir.
+## 3. Hafta – Sayfa Düzeni ve Responsive Tasarım
 
-## Siyah delik temalı ana sayfa (3. hafta tasarım güncellemesi)
-- Ana sayfanın üstüne, kullanıcının sağladığı siyah delik görseliyle büyük bir tanıtım alanı eklendi.
-- "Projeleri Keşfet" ve "Günlüğe Git" bağlantıları ilgili HTML sayfalarına gider.
-- Model Uydu, Uzay Haberleri ve Elektronik bağlantılı kartları oluşturuldu.
-- Ana sayfada siyah/bakır-turuncu görünüm; diğer sayfalar da 4. haftada koyu bir tasarımla güncellendi.
-- Tasarım yalnızca HTML ve harici CSS ile yapıldı; JavaScript, otomatik geçiş, arama veya tema düğmesi eklenmedi.
-- `img/siyah-delik-arka-plan.jpg` kullanıcının sağladığı görseldir. Yayımlamadan önce telif/kullanım iznini kontrol edin.
+Bu hafta web sitemin görünümünü ve farklı ekran boyutlarına uyumunu geliştirdim.
 
+- Tüm sayfalarda `header`, `nav` ve `footer` yapılarını düzenledim.
+- Üst menüde Flexbox kullanarak bağlantıları hizaladım.
+- Aktif sayfanın menüde farklı renkte görünmesini sağladım.
+- `viewport` ayarını kullanarak sayfaların mobil cihazlarda uygun görüntülenmesini sağladım.
+- CSS'te `@media` sorgularıyla farklı ekran genişliklerine uygun düzenlemeler yaptım.
+- Dar ekranlarda tabloların yatay kaydırılabilmesini sağladım.
+- Görsellerin ekran dışına taşmasını engelledim.
+- Ana sayfaya **Son Eklediklerim** bölümünü oluşturdum.
+- Haberler sayfasına seçilmiş uzay haberleri ekledim.
+- Elektronik sayfasında LED ve direnç örneğine, KiCad öğrenme notlarına yer verdim.
+- Mekanik sayfasına çalışma notları ekledim.
 
-## Hafta 4 - JavaScript / DOM / Olaylar
+### Siyah Delik Temalı Ana Sayfa
 
-Ana sayfaya **roket fırlatma geri sayımı** eklendi; başlangıçta seçilen Ariane 6 görevi otomatik hedeflenir.
-Kullanıcı gelecek bir tarih-saat seçer, **Geri Sayımı Başlat** düğmesine basar; gün/saat/dakika/saniye değerleri her saniye yenilenir. **Durdur** düğmesi sayacı durdurur. Örnek Tarih Seç butonuyla gerçek görev dışında bir demo da yapılabilir.
+Ana sayfamın görünümünü geliştirmek için siyah delik temalı bir tanıtım alanı hazırladım.
 
-- `index.html`: Geri sayım alanı ve JS dosyasının bağlantısı.
-- `js/script.js`: `getElementById`, `addEventListener`, `Date`, `setInterval`, `clearInterval`, `textContent` ile DOM/olay örneği.
-- `css/stil.css`: Geri sayım görünümü ve 600 px altı mobil kurallar.
+- `img/siyah-delik-arka-plan.jpg` görselini kullandım.
+- CSS'te `background-image` ile fotoğrafı arka plana yerleştirdim.
+- `background-size: cover` ile fotoğrafın alanı kaplamasını sağladım.
+- Başlık ve açıklama yazılarını görselin üzerine yerleştirdim.
+- Projeleri Keşfet ve Günlüğe Git bağlantılarını ekledim.
+- Model Uydu, Uzay Haberleri ve Elektronik bölümlerine yönlendiren kartlar oluşturdum.
+- Siyah ve turuncu ağırlıklı bir tasarım kullandım.
 
-**Test:** Live Server ile `index.html` sayfasını aç. Boş tarih, geçmiş tarih, gelecek tarih, çalışan sayaç ve Durdur butonunu dene. Tarayıcının geliştirici araçlarında 375, 768 ve 1280 px ekran genişliklerini karşılaştır. Form verileri hâlâ saklanmıyor; form doğrulama ve CRUD sonraki haftaların çalışmasıdır.
+Bu hafta HTML ve CSS kullanarak sayfalarımın daha düzenli ve farklı cihazlarda kullanılabilir olmasını hedefledim.
 
+---
 
-## Hafta 4 son geliştirmeler
-- **Örnek Tarih Seç:** Bilgisayarın yerel saatine göre bir saat sonrasını tarih girişine yerleştirir (gerçek bir fırlatma tarihi değildir).
-- **Sıfırla:** Aktif sayaç varsa durdurur, tarihi temizler, dört süre alanını 00 yapar.
-- **Yazılım Günlüğüm:** JavaScript satırı 4. haftadaki gerçek uygulamayı yansıtacak şekilde güncellendi.
-- HTML/CSS ve JavaScript dosyaları ayrı tutulmuştur. Üyelik verisi kaydedilmez.
+## 4. Hafta – JavaScript, DOM ve Kullanıcı Etkileşimleri
 
-### 4. hafta sınıf gösterimi
-1. `index.html` sayfasını VS Code Live Server ile aç.
-2. **Örnek Tarih Seç** ve **Geri Sayımı Başlat** düğmelerini kullan; saniyelerin değiştiğini göster.
-3. **Durdur** ve **Sıfırla** düğmelerini test et.
-4. Boş tarih veya geçmiş tarih girerek uyarı mesajlarını göster.
-5. F12 → cihaz görünümüyle 375 px, 768 px ve 1280 px genişliklerinde sayfayı kontrol et.
-6. `js/script.js` içinde DOM elemanlarının seçimini, `click` olayını ve `setInterval` kullanımını anlat.
+Bu hafta SpaceLog projemde JavaScript kullanmaya başladım.
 
-## Hafta 4 - Yeni görseller, içerikler ve etkileşimler
-- `gunluk.html`: MTA tanıtımı ve Uçangöz yarışmasından dört kişisel fotoğraf ve açıklama.
-- `mekanik.html`: İlk 3B baskı ve OpenRocket tasarım ekranı.
-- `elektronik.html`: Elektronik devre görseli (temsili), LED ve KiCad notları; drone prototipi fotoğrafı ile elektronik bağlantılar ve montaj çalışması.
-- `hedefler.html`: OpenRocket çalışma hedefi ve ekran görüntüsü.
-- `uydu.html`: Koyu temalı başlık ve `js/uydu.js` ile beğeni düğmesi (sayfa yenilenince sıfırlanır).
-- `haberler.html`: TRT Haber kaynaklı beş seçilmiş haber; yüklenmiş fotoğraflar ve `js/haberler.js` ile aç/kapat metinleri. Üçüncü haber için yalnızca sağlanan TRT görsel bağlantısı kullanıldı. Haberler tarihleri farklı yıllara aittir; otomatik akış değildir.
-- `index.html`: Kapaktaki haber ve elektronik görselleri değişti, hemen altındaki stok NASA fotoğrafları çıkarıldı, kişisel çalışma kartları eklendi. Canlı geri sayım korundu.
-- `hakkimda.html`, `yazilim.html`, `uyelik.html`: Görünüm ve küçük içerik iyileştirmeleri; üyelik verileri hâlâ kaydedilmez.
-- İlgili görseller `img/` klasöründedir. Bazı TRT Haber görsellerinin yayımlama hakları olabilir; siteyi herkese açık yayımlamadan önce kullanım iznini kontrol edin ve kaynakları belirtin.
-- **Test:** index.html geri sayım, uydu.html beğeni, haberler.html Devamını Oku; ayrıca 375 / 768 / 1280 piksel görünümleri.
+JavaScript ile kullanıcı işlemlerine tepki veren özellikler ekledim.
 
+### Roket Fırlatma Geri Sayımı
 
-### Hafta 4 – Günlük fotoğraf kartları
+Ana sayfaya roket fırlatma geri sayımı ekledim.
 
-Kişisel Günlük sayfasında yeni TSK Uçangöz ve MTA fotoğrafları sırayla eklendi. Önceki günlükler korunarak fotoğraf-solda/metin-sağda kartlarına dönüştürüldü. Görseller `img/` klasöründedir.
+- Kullanıcının tarih ve saat seçebilmesi için `datetime-local` alanı oluşturdum.
+- Geri Sayımı Başlat, Durdur ve Sıfırla butonlarını ekledim.
+- `Date` kullanarak hedef tarih ile mevcut zaman arasındaki farkı hesapladım.
+- `Math.floor` ve mod operatörüyle süreyi gün, saat, dakika ve saniyeye ayırdım.
+- `setInterval` ile sayacın her saniye güncellenmesini sağladım.
+- `clearInterval` ile sayacı durdurma özelliğini ekledim.
+- `textContent` kullanarak kalan süreyi ekranda gösterdim.
+- Geçersiz ve geçmiş tarih girişlerinde uyarı mesajları oluşturdum.
 
+**Kullanılan dosyalar:**
+- `index.html`
+- `js/script.js`
+- `css/stil.css`
 
-## Hafta 4 - Gerçek fırlatma örneği
-- İlk gösterimde kullanılan Ariane 6 / Amazon Leo VA271 görevinin planlanan tarihi geçmişti; 5. hafta güncellemesinde görev yenilendi.
-- **Güncel seçilen görev:** Ariane 6 (VA272), Metop-SGB1 meteoroloji uydusu. Plan: 18 Aralık 2026, 00:36 UTC (**Türkiye 03:36**; Fransız Guyanası'nda 17 Aralık 21:36).
-- **Resmî kaynak:** https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/
-- Ana sayfadaki geri sayım planlanan saati otomatik hedefler. Görev saati değişebilir.
-- Fırlatma tarihi geçerse sayaç durur; video ve test için Örnek Tarih Seç ile 1 saat sonrası seçilebilir.
-- Kapakta yer alan fotoğraf temsilî Starship fotoğrafıdır; güncel Ariane 6 görevinin gerçek görseli olarak sunulmaz.
+### Geri Sayımın Ek Özellikleri
 
+- Örnek Tarih Seç butonuyla mevcut saatten bir saat sonrası seçilebilir.
+- Sıfırla butonuyla sayaç ve seçilen tarih temizlenebilir.
+- Durdur butonuyla çalışan zamanlayıcı durdurulabilir.
+- Tarih girişinin boş veya geçmişte olup olmadığı kontrol edilir.
 
-## Hafta 4 - Son düzenleme
-- Drone prototipinin fotoğrafı ve çalışma açıklaması Mekanik sayfasından **Elektronik** sayfasına taşındı.
-- Mekanik sayfasında ilk 3B baskı ile OpenRocket bölümleri korundu.
-- Ana sayfada Elektronik ve Mekanik bağlantı kutularının açıklamaları yeni içeriklerle tutarlı hale getirildi.
-- Ana sayfadaki haber tanıtımı, güncel haber sayfasında kullanılan kaynaklarla uyumlu hale getirildi.
-- Canlı geri sayımın ilk VA271 hedefi 5. haftada **Ariane 6 (VA272) – Metop-SGB1**, 18 Aralık 2026 saat 03:36 TSİ ile değiştirildi. Tarih değişebilir; Arianespace bağlantısından kontrol edilmelidir.
-- Üyelik formu demo olarak ana sayfaya yönlendirir; bilgi kaydetmez. `localStorage` ve CRUD sonraki haftaların kapsamıdır.
+### Model Uydu Beğeni Sistemi
 
+`uydu.html` sayfasına beğeni butonu ekledim.
 
-## Hafta 5 – Form doğrulama ve localStorage
-- `uyelik.html`: Eski form alanları korundu; alanlara `id`, `label` ve hata gösterme alanları eklendi. Formun tarayıcı tarafından anında gönderilmesini engellemek için `novalidate` kullanıldı.
-- `js/uyelik.js`: `submit` ve `preventDefault`, `if/else`, `getElementById`, `textContent`, `classList`, `checkValidity`, `localStorage.getItem/setItem` ile örnek form kontrolü ve kayıt işlemi.
-- `css/stil.css`: Hata mesajları, başarılı kayıt mesajı, koyu form kartı ve telefon görünümü.
-- `yazilim.html`: Hafta 5 JavaScript kazanımları eklendi.
-- Ad ve soyad en az 2 karakter, e-posta geçerli formatta, doğum tarihi geçmişte olmalıdır. Kayıt, kullanıcının Kaydet düğmesine basmasıyla yapılır.
-- Örnek kayıtta sadece ad, soyad, e-posta ve ilgi alanları saklanır. **Doğum tarihi ve serbest mesaj saklanmaz.**
-- Bu gerçek bir üyelik hizmeti değildir: Sunucuya veri gönderilmez. `localStorage` kayıtları yalnızca kaydın oluşturulduğu tarayıcı ve site adresinde bulunur. Başka kullanıcılar bu kayıtlara erişemez. Gerçek veriler yerine örnek veriler kullanılmalıdır.
-- Başarı mesajından 3 saniye sonra ana sayfaya yönlendirilir.
-- 6. hafta için plan: Kaydedilen üyeleri görüntüleme, düzenleme ve silme (CRUD). Bu hafta bu işlemler yapılmadı.
+- `getElementById` ile butonu seçtim.
+- `addEventListener` ile tıklama olayını dinledim.
+- Beğeni sayısını JavaScript ile değiştirdim.
+- `textContent` ile sonucu ekranda gösterdim.
 
-### Hafta 5 sınıf gösterimi / kontrol
-1. `uyelik.html` sayfasını **Live Server** ile aç. GitHub Pages adresinde de denenebilir.
-2. Boş form gönder: Zorunlu alanların altında hata mesajlarını göster.
-3. Yanlış e-posta, tek harflik ad ve gelecek doğum tarihi örneklerini ayrı ayrı dene.
-4. Formdaki dört alanın doluluğunun ilerleme çubuğuna yansıdığını göster.
-5. Örnek bilgilerle Kaydet butonuna bas: başarı mesajını ve ana sayfa yönlendirmesini göster.
-6. F12 → Console içinde `JSON.parse(localStorage.getItem("spacelog_uyeler"))` komutuyla yalnızca yerel kayıtları kontrol et. **Gerçek kişisel verileri sınıf videosunda gösterme.**
-7. Test kaydını silmek istersen Console üzerinde `localStorage.removeItem("spacelog_uyeler")` yaz.
-8. Haber butonları, Model Uydu beğenisi ve ana sayfa geri sayımının çalışmaya devam ettiğini kontrol et.
+Bu özellik `js/uydu.js` dosyasında bulunmaktadır. Beğeni sayısı sayfa yenilendiğinde sıfırlanır.
 
+### Haberler Sayfası – Devamını Oku
 
-## Hafta 5 - Geliştirilmiş kullanıcı deneyimi
-- `uyelik.html`: Formun tablo yerleşimi yerine üç bölüm ve sağda profil kartıyla görsel olarak yeniden tasarlanması.
-- `js/uyelik.js`: Form alanları doldurulurken ilerleme göstergesi; ilgiler, ad ve alanla değişen profil önizlemesi; mesaj uzunluğu sayacı.
-- `js/uyelik.js`: Boş ya da hatalı alanlarda uyarı mesajları; hata giderildiğinde anlık temizleme. Geçerli form, Kaydet butonuna basıldığında sadece tarayıcıdaki `spacelog_uyeler` anahtarına eklenir.
-- `css/stil.css`: Kartlar, adım sayıları, ilerleme çubuğu, ilgi seçme butonları ve 900/600 px mobil düzen.
-- **Güvenlik:** Önizleme kayıt yapmaz. Kaydet butonuna basıldığında ad, soyad, e-posta ve tercihleri tarayıcıda saklanır; doğum tarihi ve mesaj saklanmaz. Demo örnek bilgilerle denenmelidir.
-- **6. haftaya bırakılanlar:** Üye listesini görüntüleme, kayıtları düzenleme ve silme (CRUD) yapılmadı.
+Haberler sayfasındaki içeriklere Devamını Oku özelliği ekledim.
 
-### Yeni 5. hafta video gösterimi
-1. `uyelik.html` sayfasını aç; soldaki boş formu ve sağdaki profil kartını göster.
-2. Ad ve soyad girerken kartın ve ilerleme çubuğunun değiştiğini göster.
-3. İlgi alanı kutularını seç ve profil kartının anında güncellendiğini göster.
-4. Yanlış e-posta girip alandan ayrıl: kırmızı hata mesajını göster. Doğrusunu girince hata kalksın.
-5. Mesaj alanında karakter sayacını göster.
-6. Dört zorunlu alan tamamlandığında ilerleme çubuğunun %100 olduğunu göster.
-7. Örnek bilgilerle Kaydet düğmesine bas; başarı mesajını ve yönlendirmeyi göster.
-8. F12/Console ile `localStorage.getItem("spacelog_uyeler")` kontrolünü **gerçek kullanıcı verilerini göstermeden** yap.
+- Haber ayrıntılarını HTML'de `hidden` özelliğiyle gizledim.
+- `querySelectorAll` ile haber butonlarını seçtim.
+- `forEach` ile her butona tıklama olayı ekledim.
+- Tıklama sonucunda haberin ayrıntılarını gösterip gizledim.
+- `textContent` kullanarak buton yazısını Devamını Oku ve Daha Az Göster olarak değiştirdim.
+- `aria-expanded` özelliğini güncelleyerek erişilebilirliği destekledim.
 
-### Hafta 5 - Sade arayüz düzenlemesi
-- Uzun bilgilendirme paragrafı ve ayrı saklama onay kutusu kaldırıldı; kayıt için kullanıcı **Kaydet** düğmesine basar.
-- Düğme metni kısaltıldı; zorunlu alanlar dipnotu ve saklama açıklaması arayüzden kaldırıldı.
-- İlerleme çubuğu artık dört zorunlu alan üzerinden (%25 adım) hesaplanır.
-- Sağdaki canlı profil önizlemesi ve 5. hafta JavaScript doğrulaması korunmuştur.
+Bu işlemler `js/haberler.js` dosyasında bulunmaktadır.
 
-## 5. hafta – Roket geri sayımı güncellemesi
-- `index.html` dosyasında geçmiş VA271/Amazon Leo görevi, VA272/Metop-SGB1 ile değiştirildi.
-- Aynı sayfadaki uzun ve tekrarlayan demo açıklaması kaldırıldı; kullanıcı yine Örnek Tarih Seç düğmesini kullanabilir.
-- `js/script.js` içindeki UTC hedefi `2026-12-18T00:36:00Z` olarak güncellendi; Türkiye saatiyle 03:36.
-- Kapaktaki Starship fotoğrafının temsilî olduğu açıkça belirtildi.
-- Görev tarihi Arianespace duyurusunda 25 Kasım 2026'da yer almaktadır; değişirse hem HTML hem JavaScript saati güncellenmelidir.
+### Yeni Görseller ve İçerikler
+
+- Günlük sayfasına MTA ve Uçangöz çalışmalarından fotoğraflar ekledim.
+- Mekanik sayfasına ilk 3B baskı ve OpenRocket görsellerini ekledim.
+- Elektronik sayfasına devre ve drone prototipi görsellerini ekledim.
+- Hedeflerim sayfasına OpenRocket çalışmamı ekledim.
+- Haberler sayfasına fotoğraflı uzay haberleri ekledim.
+- Sayfaların koyu temalı tasarımlarını geliştirdim.
+- Drone prototipine ilişkin içeriği Mekanik sayfasından Elektronik sayfasına taşıdım.
+
+### Roket Görevi Güncellemesi
+
+Geri sayımda ilk kullanılan görevin tarihi geçtiği için görev bilgilerini güncelledim.
+
+Seçilen görev: **Ariane 6 (VA272) – Metop-SGB1**
+
+Proje hazırlanırken kullanılan planlanan fırlatma tarihi: **18 Aralık 2026, saat 03.36 (Türkiye saati)**
+
+Resmî kaynak:  
+https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/
+
+Fırlatma tarihinin değişebileceği dikkate alınmıştır. Ana sayfadaki Starship fotoğrafı temsilî görseldir.
+
+### 4. Hafta Testleri
+
+1. Roket geri sayımı başlatıldı.
+2. Durdur ve Sıfırla butonları denendi.
+3. Geçmiş ve boş tarih girişleri kontrol edildi.
+4. Model Uydu beğeni butonu test edildi.
+5. Haberler sayfasındaki Devamını Oku butonları test edildi.
+6. Farklı ekran genişliklerinde sayfa düzenleri kontrol edildi.
+
+Bu hafta JavaScript, DOM, fonksiyonlar ve olay yönetimi üzerine uygulamalar yaptım.
+
+---
+
+## 5. Hafta – Üyelik Formu ve Form Doğrulama
+
+Bu hafta önceden hazırladığım HTML üyelik formunu JavaScript kullanarak geliştirdim.
+
+### Form Doğrulama
+
+- Ad, soyad, e-posta ve doğum tarihi alanları için doğrulama ekledim.
+- Ad ve soyadın en az iki karakter olmasını kontrol ettim.
+- E-posta adresinin geçerli biçimde girilip girilmediğini kontrol ettim.
+- Doğum tarihinin geçerli ve geçmişte olmasını sağladım.
+- Hatalı girişlerde ilgili alanın altında uyarı mesajları gösterdim.
+- Hatalar düzeltildiğinde uyarıların güncellenmesini sağladım.
+
+Kullandığım JavaScript işlemleri:
+
+- `addEventListener`
+- `submit`
+- `preventDefault`
+- `getElementById`
+- `textContent`
+- `classList`
+- `checkValidity`
+- `if/else`
+
+### Üyelik Formunun Tasarımı
+
+Üyelik formunun görünümünü yeniden düzenledim.
+
+- Formu üç bölüme ayırdım.
+- Temel Bilgiler bölümünü oluşturdum.
+- İlgi Alanları bölümünü oluşturdum.
+- Kontrol ve Kayıt bölümünü oluşturdum.
+- Sağ tarafa canlı profil önizlemesi ekledim.
+- Formun üstüne tamamlanma çubuğu yerleştirdim.
+- Kullanıcı mesajı için karakter sayacı ekledim.
+
+### Canlı Profil Kartı
+
+Kullanıcı formdaki bilgileri yazdıkça profil kartının güncellenmesini sağladım.
+
+- `input` olayını dinledim.
+- `.value` ile kullanıcının girdiği bilgileri aldım.
+- `textContent` ile profil kartının yazılarını değiştirdim.
+- `querySelectorAll` ile seçilen ilgi alanlarını buldum.
+- `forEach` ve `appendChild` ile ilgi alanlarını profil kartında gösterdim.
+- Kullanıcının adının ilk harfini avatar alanına yerleştirdim.
+
+### Tamamlanma Çubuğu
+
+Dört zorunlu alanın geçerliliğine göre bir ilerleme çubuğu oluşturdum.
+
+- Her geçerli zorunlu alan için %25 ilerleme hesaplandı.
+- JavaScript ile çubuğun `style.width` değeri güncellendi.
+- Dört alan da geçerli olduğunda tamamlanma oranı %100 oldu.
+
+### Kayıt İşlemi
+
+Kullanıcı Kaydet butonuna bastığında bilgiler JavaScript ile kontrol edilir.
+
+Geçerli bilgiler tarayıcının `localStorage` alanına kaydedilir.
+
+Kullanılan işlemler:
+
+- `localStorage.getItem`
+- `localStorage.setItem`
+- `JSON.parse`
+- `JSON.stringify`
+
+Kayıtlarda ad, soyad, e-posta ve ilgi alanı tercihleri saklanır. Doğum tarihi ve isteğe bağlı mesaj saklanmaz.
+
+Bu sistem gerçek bir çevrimiçi üyelik sistemi değildir. Veriler yalnızca kullanılan tarayıcıda saklanır; sunucu veya veritabanına gönderilmez.
+
+### Görsel Düzenlemeler
+
+- Üyelik formunun renkleri ve kutu tasarımları geliştirildi.
+- İlerleme çubuğu ve profil kartı tasarlandı.
+- İlgi alanları seçimleri buton görünümüne dönüştürüldü.
+- Mobil ekranlar için CSS düzenlemeleri yapıldı.
+- Gereksiz açıklamalar ve uzun bilgilendirme metinleri kaldırıldı.
+
+### 5. Hafta Testleri
+
+1. Boş form gönderildiğinde hata mesajları kontrol edildi.
+2. Tek karakterli ad ve soyad denendi.
+3. Hatalı e-posta adresi kontrol edildi.
+4. Gelecek doğum tarihi denendi.
+5. Tamamlanma çubuğunun çalışması kontrol edildi.
+6. Canlı profil kartının güncellenmesi test edildi.
+7. Mesaj karakter sayacı kontrol edildi.
+8. Geçerli örnek bilgilerle kayıt işlemi denendi.
+
+Bu hafta JavaScript ile form doğrulama, DOM işlemleri ve kullanıcı etkileşimleri üzerine çalıştım.
+
+---
+
+## 6. Hafta – Üye Listesi, Tarihte Bugün ve Uzay Quiz
+
+Bu hafta SpaceLog web sitemin mevcut içeriklerini koruyarak yeni sayfalar ve kullanıcı etkileşimleri ekledim.
+
+### Üyelik Formu Güncellemeleri
+
+`uyelik.html` dosyasında bazı değişiklikler yaptım.
+
+- İlgi alanları bölümüne Haberleşme ve Mekanik seçeneklerini ekledim.
+- Yeni seçenekleri `checkbox` elemanlarıyla oluşturdum.
+- Kullanıcının birden fazla ilgi alanı seçebilmesini sağladım.
+- Seçilen alanların sağdaki canlı profil kartında gösterilmesini korudum.
+- Profil kartının altındaki gereksiz bilgilendirme kutularını kaldırdım.
+
+### Üye Listesi Sayfası
+
+`uyeler.html` adında yeni bir sayfa oluşturdum.
+
+Bu sayfada kayıtlı üyeleri görüntüleme, arama, düzenleme ve silme işlemlerini geliştirdim.
+
+**Kayıtlı üyeleri görüntüleme:**
+- `localStorage.getItem` ile daha önce kaydedilmiş bilgileri okudum.
+- `JSON.parse` ile kayıtları JavaScript verisine dönüştürdüm.
+- `forEach` ile üyeleri tek tek işledim.
+- `createElement` kullanarak her üye için bir kart oluşturdum.
+- `appendChild` ile kartları sayfaya ekledim.
+
+**Üye arama:**
+- Ad, soyad ve e-posta üzerinden arama alanı oluşturdum.
+- `input` olayını dinleyerek kullanıcı yazdıkça sonuçların güncellenmesini sağladım.
+- `filter` kullanarak arama metnine uygun kayıtları listeledim.
+
+**Üye düzenleme:**
+- Her üye kartına Düzenle butonu ekledim.
+- Butona basıldığında ilgili üyenin bilgilerini forma aktardım.
+- Kullanıcının bilgileri değiştirmesini sağladım.
+- Güncellenen bilgileri yeniden kaydettim.
+
+**Üye silme:**
+- Her üye kartına Sil butonu ekledim.
+- `confirm` ile kullanıcıdan silme onayı aldım.
+- `splice` kullanarak ilgili kaydı diziden kaldırdım.
+- Güncellenmiş listeyi tekrar kaydettim.
+
+Üye Kayıt ve Üye Listesi sayfaları aynı `spacelog_uyeler` kayıt anahtarını kullanır.
+
+Bu sistemde sunucu veya veritabanı bulunmaz. Kayıtlar yalnızca kullanılan tarayıcıda saklanır.
+
+### Tarihte Bugün Sayfası
+
+`tarihte-bugun.html` adında yeni bir sayfa hazırladım.
+
+Bu sayfada uzay tarihindeki önemli olayları anlattım.
+
+Eklediğim olaylar:
+
+- Sputnik 1'in fırlatılması
+- Yuri Gagarin'in uzaya çıkması
+- Apollo 11'in Ay'a inişi
+- Hubble Uzay Teleskobu'nun fırlatılması
+- James Webb Uzay Teleskobu'nun fırlatılması
+
+Sayfada `article`, `span`, `h3` ve `p` etiketlerini kullandım.
+
+CSS Grid ile olayları kartlar halinde düzenledim. `@media` sorgularıyla dar ekranlarda kartların alt alta görünmesini sağladım.
+
+Bu sayfadaki bilgiler HTML içerisine sabit olarak yazılmıştır. Dışarıdan veri çekme veya otomatik tarih güncelleme işlemi kullanılmamıştır.
+
+### Uzay Quiz Sayfası
+
+`quiz.html` ve `js/quiz.js` dosyalarını oluşturdum.
+
+Uzay hakkında beş soruluk çoktan seçmeli bir bilgi testi hazırladım.
+
+- Sorular için `form` ve `fieldset` kullandım.
+- Soruların başlıklarını `legend` ile oluşturdum.
+- Seçenekleri `radio` input elemanlarıyla hazırladım.
+- Kullanıcının her soruda bir seçenek işaretleyebilmesini sağladım.
+- Doğru cevapları JavaScript dizisinde tuttum.
+- `for` döngüsüyle beş soruyu sırayla kontrol ettim.
+- `querySelector` ve `:checked` ile işaretlenen cevapları buldum.
+- `if` koşuluyla kullanıcının cevabını doğru cevapla karşılaştırdım.
+- Her doğru cevap için 20 puan ekledim.
+- Toplam puanı `textContent` ile sayfanın altında gösterdim.
+- Eksik cevap verilirse uyarı gösterdim.
+- Sıfırla butonuyla seçimleri ve sonuç alanını temizledim.
+
+Quiz sonuçları herhangi bir yere kaydedilmez. `localStorage` veya dış veri kaynağı kullanılmamıştır.
+
+### Mekanik Sayfası Düzenlemeleri
+
+`mekanik.html` sayfasında fotoğraf boyutlarını düzenledim.
+
+- İlk 3B baskı ve OpenRocket görsellerinin yüksekliklerini eşitledim.
+- CSS'te `height` özelliğini kullandım.
+- `object-fit: cover` ile fotoğrafların oranlarını koruyarak kutulara yerleşmesini sağladım.
+- Farklı ekran genişlikleri için görsel boyutlarını düzenledim.
+
+### Yazılım Sayfası Düzenlemeleri
+
+`yazilim.html` sayfasına yeni bir fotoğraf ve açıklama alanı ekledim.
+
+- Görsel için `img` etiketini kullandım.
+- `src` ile fotoğrafın dosya yolunu belirttim.
+- `alt` ile görselin açıklamasını ekledim.
+- Görseli ve metni yan yana göstermek için mevcut CSS düzeninden yararlandım.
+- Tarihte Bugün ve Uzay Quiz sayfalarına bağlantılar ekledim.
+
+### Genel Sayfa Düzenlemeleri
+
+- Yeni sayfaların bağlantılarını üst menüye ekledim.
+- Ana sayfaya yeni sayfalara yönlendiren bağlantılar yerleştirdim.
+- Önceki haftalarda oluşturduğum sayfaların temel içeriklerini korudum.
+- HTML, CSS ve JavaScript dosyalarını ayrı klasörlerde tutmaya devam ettim.
+
+### 6. Hafta Testleri
+
+1. Üye kayıt formundaki yeni ilgi alanlarını kontrol ettim.
+2. Canlı profil kartının güncellendiğini test ettim.
+3. Örnek üye kaydı oluşturup Üye Listesi sayfasında görüntüledim.
+4. Üye arama, düzenleme ve silme işlemlerini kontrol ettim.
+5. Tarihte Bugün sayfasındaki beş tarihî olayın görünümünü kontrol ettim.
+6. Uzay Quiz'deki beş soruya cevap vererek puan hesaplamayı denedim.
+7. Quiz'in Sıfırla butonunu test ettim.
+8. Mekanik sayfasındaki fotoğrafların boyutlarını kontrol ettim.
+9. Yazılım sayfasındaki yeni görselin görüntülenmesini kontrol ettim.
+
+Bu haftaki çalışmalarımda HTML, CSS, JavaScript, DOM işlemleri, olay yönetimi, form etkileşimleri ve temel puan hesaplama işlemlerini uyguladım.
+
+**Not:** Bu hafta hazırladığım Tarihte Bugün ve Uzay Quiz sayfalarında sunucu, harici veri çekme veya yeni bir veri saklama sistemi kullanmadım. Önceki haftada geliştirdiğim üyelik sistemi ise `localStorage` kullanmaya devam etmektedir.
