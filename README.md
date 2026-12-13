@@ -394,3 +394,79 @@ Quiz sonuçları herhangi bir yere kaydedilmez. `localStorage` veya dış veri k
 Bu haftaki çalışmalarımda HTML, CSS, JavaScript, DOM işlemleri, olay yönetimi, form etkileşimleri ve temel puan hesaplama işlemlerini uyguladım.
 
 **Not:** Bu hafta hazırladığım Tarihte Bugün ve Uzay Quiz sayfalarında sunucu, harici veri çekme veya yeni bir veri saklama sistemi kullanmadım. Önceki haftada geliştirdiğim üyelik sistemi ise `localStorage` kullanmaya devam etmektedir.
+
+## 7. Hafta – JavaScript ile Yeni Etkileşimli Özellikler
+
+Bu hafta SpaceLog web siteme yeni JavaScript özellikleri ekledim. Önceki haftalarda oluşturduğum sayfaları koruyarak ana sayfa, günlük, hedeflerim ve Uzay Quiz bölümlerinde geliştirmeler yaptım.
+
+### Ana Sayfa – Uzay Bildirimleri
+
+- Ana sayfaya Uzay Bildirimleri bölümü eklendi.
+- Roket fırlatmaları, uzay gelişmeleri ve uzay tarihiyle ilgili bildirimler hazırlandı.
+- `addEventListener` kullanılarak bildirimleri gösterme ve gizleme özelliği oluşturuldu.
+- `hidden` özelliğiyle bildirim alanının görünürlüğü değiştirildi.
+- `textContent` ile buton yazısı güncellendi.
+- Bildirimleri kategorilerine göre filtreleme özelliği eklendi.
+- `Date` ve `Math.ceil` kullanılarak sitede kayıtlı fırlatma tarihine kalan süre hesaplandı.
+- Bildirimlerdeki Okundu özelliği kaldırılarak tasarım sadeleştirildi.
+
+### Günlük – Arama ve Filtreleme
+
+- Günlük sayfasına kelime arama alanı eklendi.
+- Kullanıcı yazdıkça ilgili günlük kartlarının görüntülenmesi sağlandı.
+- `input` olayıyla aramanın anlık çalışması sağlandı.
+- `includes` kullanılarak günlük metinleri aranan kelimeyle karşılaştırıldı.
+- Kategori seçme ve filtreleri temizleme özellikleri eklendi.
+- `forEach` ve `hidden` kullanılarak eşleşmeyen kartlar gizlendi.
+
+### Günlük – Yeni Not Ekleme
+
+- Kullanıcının başlık, kategori ve açıklama girerek yeni günlük notu ekleyebileceği form oluşturuldu.
+- `submit` ve `preventDefault` ile form işlemi JavaScript üzerinden yönetildi.
+- Boş başlık ve açıklama kontrolü eklendi.
+- `createElement` kullanılarak yeni günlük kartları oluşturuldu.
+- `textContent` ile kullanıcı bilgileri kartlara yazıldı.
+- `prepend` ile yeni kartların listenin başında görünmesi sağlandı.
+- Eklenen notlar sayfa açıkken görüntülenir; sayfa yenilendiğinde sıfırlanır.
+
+### Hedeflerim – Proje Durum Takibi
+
+- Hedeflerim sayfasına projelerin durumlarını gösteren kartlar eklendi.
+- Projeler için Planlanıyor, Devam ediyor ve Tamamlandı seçenekleri oluşturuldu.
+- `select` ve `change` olayıyla proje durumlarının değiştirilmesi sağlandı.
+- `forEach` ve `if` kullanılarak devam eden ve tamamlanan proje sayıları hesaplandı.
+- `textContent` ile proje durumlarının özeti güncellendi.
+- Yüzdelik ilerleme çubukları kaldırılarak bölüm sadeleştirildi.
+
+### Uzay Quiz – 10 Soruluk Bilgi Testi
+
+- Daha önce hazırladığım beş soruluk quiz, on soruya çıkarıldı.
+- HTML'de `fieldset`, `legend` ve `radio` elemanları kullanıldı.
+- Doğru cevaplar JavaScript dizisinde tutuldu.
+- `for` döngüsüyle kullanıcının cevapları kontrol edildi.
+- `if` koşuluyla doğru cevaplar belirlendi.
+- Her doğru cevap için 10 puan verildi.
+- Toplam puan, doğru ve yanlış sayısı ekranda gösterildi.
+- Sıfırla butonu korundu.
+- CSS Grid ve medya sorgularıyla masaüstü ve mobil görünüm düzenlendi.
+
+### Genel Tasarım Düzenlemeleri
+
+- Gereksiz açıklama ve bilgilendirme metinleri kaldırıldı.
+- Bildirim ve proje takip bölümlerinin görünümü sadeleştirildi.
+- Önceki haftalarda hazırlanan HTML, CSS ve JavaScript yapıları korundu.
+- Yeni özellikler mevcut SpaceLog tasarımıyla uyumlu hale getirildi.
+
+### 7. Hafta Testleri
+
+1. Bildirimleri Göster/Gizle butonu test edildi.
+2. Bildirim kategorileri kontrol edildi.
+3. Günlükte kelime arama denendi.
+4. Kategori filtreleri ve filtre temizleme işlemi test edildi.
+5. Yeni günlük notu eklendi.
+6. Proje durumları değiştirilerek sayaçlar kontrol edildi.
+7. On soruluk Quiz'in puan hesaplaması test edildi.
+8. Quiz sıfırlama butonu kontrol edildi.
+9. Masaüstü ve mobil ekran düzenleri incelendi.
+
+Bu haftaki çalışmalarımda JavaScript DOM işlemleri, olay yönetimi, koşullar, döngüler, form işlemleri ve temel tarih hesaplamalarını kullandım. Önceki haftalardaki üyelik kayıt sistemi korunmuştur. Yedinci hafta için geliştirilen yeni etkileşimli alanlarda ek bir `localStorage` kayıt sistemi oluşturulmamıştır.
