@@ -1,3 +1,4 @@
+/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 :root {
     --ana-renk: #14213D;
     --vurgu-renk: #FCA311;
@@ -559,7 +560,9 @@ header nav a.aktif .nav-simge { filter: brightness(0); }
 }
 
 
-
+/* ===============================================================
+   HAFTA 6 – Kayıtlı Üyeler / CRUD (uyeler.html)
+   =============================================================== */
 .ic-sayfa-koyu main.uye-yonetimi {max-width:1160px;background:transparent;border:0;padding:10px 24px 42px;color:#eaf0f9;}
 .uye-hero {background:linear-gradient(115deg,#19263b,#101623 65%,#30251d);border:1px solid #34455d;border-radius:18px;padding:29px 34px;margin:20px 0 24px;}
 .uye-hero h1 {font-size:clamp(1.7rem,3.5vw,2.5rem);margin:12px 0;}
@@ -617,6 +620,9 @@ header nav a.aktif .nav-simge { filter: brightness(0); }
 }
 
 
+/* ===============================================================
+   HAFTA 6 – Sabit Uzay Tarihi ve Basit Quiz
+   =============================================================== */
 .mekanik-not {color:#c4cfde;margin:4px 0 18px;}
 .resimli-blok>img {height:240px;}
 
@@ -654,4 +660,146 @@ header nav a.aktif .nav-simge { filter: brightness(0); }
   .tarih-hero,.quiz-hero,.tarih-panel,.quiz-soru {padding:20px 16px;}
   .resimli-blok>img {height:215px;}
   .quiz-butonlar button {flex:1 1 auto;}
+}
+
+
+/* ===================== HAFTA 7: Bildirim, Gunluk Arama ve Takip ===================== */
+.site-bildirimler {max-width:1050px;margin:30px auto 0;padding:24px;background:#19243a;border:1px solid #47566e;border-radius:18px;color:#e8effa;}
+.site-bildirimler h2,.site-bildirimler h3 {color:#fff;margin:5px 0;}
+.site-bildirimler p {color:#cbd6e8;line-height:1.6;}
+.site-bildirim-ust {display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
+.site-bildirim-ust p {margin:0 0 12px;}
+#bildirim-dugmesi {padding:10px 16px;border:1px solid #eab06c;border-radius:9px;background:#b97735;color:#fff;font:inherit;font-weight:bold;cursor:pointer;}
+.site-bildirim-icerik {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0;}
+.site-bildirim-icerik[hidden] {display:none;}
+.site-bildirim-karti {background:#26364d;border:1px solid #526178;border-radius:13px;padding:17px;min-width:0;}
+.site-bildirim-karti h3 {font-size:1.12rem;}
+.site-bildirim-karti a {color:#ffbe80;}
+.site-bildirim-karti p {font-size:.91rem;}
+.bildirim-tur {font-size:.7rem;color:#f5bc83;font-weight:bold;letter-spacing:.9px;}
+.site-bildirimler .bildirim-dipnot {font-size:.81rem;margin:6px 0 0;color:#aebdd1;}
+.gunluk-arama-panel,.gunluk-ekleme-panel,.proje-takip {background:#1b293d;border:1px solid #485875;border-radius:15px;padding:22px;margin:20px 0;}
+.gunluk-arama-panel h2,.gunluk-ekleme-panel h2,.proje-takip h2 {margin-top:0;}
+.gunluk-arama-panel label,.gunluk-form-alan label,.proje-takip-kart label {display:block;font-size:.92rem;font-weight:bold;margin:5px 0;}
+.gunluk-arama-panel input,.gunluk-form-alan input,.gunluk-form-alan textarea,.gunluk-form-alan select,.proje-takip-kart select {width:100%;max-width:100%;background:#f5f6fa;color:#1c2839;padding:10px 12px;border:1px solid #8391a6;border-radius:8px;font:inherit;}
+.gunluk-arama-panel input {max-width:550px;}
+.gunluk-arama-panel p {color:#c5d1e2;}
+.gunluk-karti[hidden],.gunluk-ek-kart[hidden] {display:none !important;}
+.gunluk-form-alan {margin:12px 0;}
+.gunluk-ekleme-panel>p,.proje-takip>p {color:#bbc8d9;}
+.gunluk-ekle-buton {padding:10px 16px;border:0;border-radius:8px;background:#e9a14b;color:#152035;font:inherit;font-weight:bold;cursor:pointer;}
+.gunluk-ekleme-hata {color:#f3bc87;min-height:20px;}
+.gunluk-yeni-liste {display:grid;gap:13px;margin-top:15px;}
+.gunluk-ek-kart {background:#25354e;border:1px solid #506482;border-radius:13px;padding:19px;}
+.gunluk-ek-kart small {color:#f8bd7c;}
+.gunluk-ek-kart h3 {margin:8px 0 2px;}
+.gunluk-ek-kart p {margin:0;color:#d3deec;}
+.proje-durum-ozet {background:#2b3e58;border:1px solid #64738e;border-radius:10px;color:#ffe0b6;padding:12px 16px;margin:17px 0;}
+.proje-takip-listesi {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+.proje-takip-kart {background:#26354b;border:1px solid #53627b;border-radius:13px;padding:17px;min-width:0;}
+.proje-takip-kart h3 {margin:0 0 6px;}
+.proje-takip-kart p {color:#d0dbe8;min-height:45px;font-size:.9rem;}
+.proje-takip-kart select {max-width:260px;margin:4px 0 8px;}
+.proje-takip .proje-takip-not {font-size:.82rem;margin-bottom:0;}
+@media (max-width:900px) {.site-bildirimler {margin:15px 12px 0;}.site-bildirim-icerik {grid-template-columns:1fr;}}
+@media (max-width:650px) {.site-bildirimler {padding:18px;}.proje-takip-listesi {grid-template-columns:1fr;}.gunluk-arama-panel,.gunluk-ekleme-panel,.proje-takip {padding:17px;}}
+
+
+/* =============== HAFTA 7 – Görsel iyileştirmeler =============== */
+/* Bildirim paneli */
+.site-bildirimler {background:linear-gradient(125deg,#1b2b43,#111b2c);box-shadow:0 16px 38px rgba(0,0,0,.17);}
+.site-bildirimler h2 {display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.bildirim-araclar {display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;}
+.bildirim-filtreler {display:flex;gap:8px;flex-wrap:wrap;}
+.bildirim-filtre {font:inherit;font-size:.85rem;padding:8px 12px;border-radius:9px;background:#23354d;color:#e9f1ff;border:1px solid #536783;cursor:pointer;}
+.bildirim-filtre.aktif {background:#d49246;color:#181c2b;border-color:#ffcc86;font-weight:bold;}
+.bildirim-filtre-sonuc {font-size:.84rem;margin:10px 0 4px;color:#c4d0df;}
+.site-bildirim-karti {display:flex;flex-direction:column;align-items:flex-start;gap:6px;transition:opacity .15s,border-color .15s;}
+.site-bildirim-karti[hidden] {display:none;}
+
+/* Günlük filtreleme */
+.gunluk-arama-panel {background:linear-gradient(125deg,#20314b,#18263a);}
+.gunluk-arama-panel .gunluk-arama-aciklama {margin:0 0 12px;font-size:.9rem;}
+.gunluk-arama-yerlesim {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(180px,1fr) auto;gap:12px;align-items:end;}
+.gunluk-arama-yerlesim>div {min-width:0;}
+.gunluk-arama-yerlesim label {margin-bottom:7px;}
+.gunluk-arama-yerlesim input,.gunluk-arama-yerlesim select {width:100%;max-width:none;min-height:44px;}
+.gunluk-ikincil-buton {font:inherit;cursor:pointer;padding:10px 14px;min-height:44px;border-radius:9px;background:#35465f;color:#eff3fc;border:1px solid #71849d;}
+.gunluk-ikincil-buton:hover {background:#455d7c;}
+.gunluk-arama-panel #gunluk-arama-sonuc {margin:14px 0 0;font-size:.88rem;color:#ffd39e;}
+
+/* Proje takibi */
+.proje-takip {background:linear-gradient(135deg,#1b2a40,#162239);}
+.proje-takip-kart {display:flex;flex-direction:column;gap:5px;}
+.proje-takip-kart p {min-height:0;margin:6px 0 15px;}
+.proje-takip-kart select {max-width:none;}
+.proje-takip .proje-durum-ozet {margin:16px 0;}
+@media (max-width:850px) {.gunluk-arama-yerlesim {grid-template-columns:1fr 1fr;}.gunluk-arama-yerlesim button {grid-column:1/-1;justify-self:start;}}
+@media (max-width:600px) {.gunluk-arama-yerlesim {grid-template-columns:1fr;}.gunluk-arama-yerlesim button {grid-column:auto;width:100%;}}
+
+/* =============== HAFTA 7 – Sade tasarım ve 10 soruluk Quiz =============== */
+/* 10 soru: geniş ekranda iki kart yan yana, dar ekranda tek sütun. */
+.quiz-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+.quiz-form > .quiz-soru {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    padding: 17px 18px 19px;
+    border: 1px solid #41536c;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+.quiz-form .quiz-soru legend {
+    padding: 0 5px;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.quiz-form .quiz-soru label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 10px 0 0;
+    padding: 11px 13px;
+    line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.quiz-form .quiz-soru input[type="radio"] {
+    flex: 0 0 auto;
+    width: 17px;
+    height: 17px;
+    margin: 3px 0 0;
+    padding: 0;
+    accent-color: #eaa14d;
+}
+.quiz-butonlar,
+.quiz-sonuc {grid-column: 1 / -1;}
+.quiz-butonlar {margin-top: 8px;}
+.quiz-sonuc {width: 100%;box-sizing: border-box;overflow-wrap:anywhere;}
+.quiz-form .quiz-soru label:has(input:checked) {border-color:#f4b366;background:#35435b;}
+
+/* Proje durumları: yalnızca başlık, açıklama ve seçim alanı. */
+.proje-takip-kart {display:block;min-width:0;}
+.proje-takip-kart select {display:block;width:100%;max-width:100%;margin-top:6px;}
+.proje-takip .proje-durum-ozet {margin:17px 0 10px;}
+@media (max-width: 800px) {
+    .quiz-form {grid-template-columns:1fr;gap:18px;}
+}
+@media (max-width: 500px) {
+    .quiz-form > .quiz-soru {padding:15px 13px 17px;}
+    .quiz-form .quiz-soru legend {font-size:.95rem;}
+    .quiz-form .quiz-soru label {padding:10px 11px;}
 }
