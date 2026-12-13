@@ -68,6 +68,40 @@
 </table>
 </div>
 <hr/>
+<!-- HAFTA 7: Basit proje durum takibi -->
+<section class="proje-takip" aria-labelledby="proje-takip-baslik">
+<span class="bolum-kicker">HAFTA 7 · PROJE TAKİBİ</span>
+<h2 id="proje-takip-baslik">Projelerimin Durumu</h2>
+<p>Projelerimin hangi aşamada olduğunu gösteriyorum. İstersen durumlarını aşağıdan değiştirebilirsin.</p>
+<div class="proje-takip-listesi">
+  <article class="proje-takip-kart">
+    <h3>OpenRocket Modelleme</h3>
+    <p>İlk modeli oluşturdum; tasarımı geliştirmeye devam ediyorum.</p>
+    <label for="takip-roket">Proje durumu</label>
+    <select id="takip-roket" class="proje-durum-secimi"><option>Planlanıyor</option><option selected>Devam ediyor</option><option>Tamamlandı</option></select>
+  </article>
+  <article class="proje-takip-kart">
+    <h3>İlk 3B Baskı</h3>
+    <p>İlk işlevsel baskı denememi tamamladım.</p>
+    <label for="takip-baski">Proje durumu</label>
+    <select id="takip-baski" class="proje-durum-secimi"><option>Planlanıyor</option><option>Devam ediyor</option><option selected>Tamamlandı</option></select>
+  </article>
+  <article class="proje-takip-kart">
+    <h3>SolidWorks Öğrenme</h3>
+    <p>Eskiz ve katı modelleme çalışmalarını sürdürüyorum.</p>
+    <label for="takip-solidworks">Proje durumu</label>
+    <select id="takip-solidworks" class="proje-durum-secimi"><option>Planlanıyor</option><option selected>Devam ediyor</option><option>Tamamlandı</option></select>
+  </article>
+  <article class="proje-takip-kart">
+    <h3>SpaceLog Web Sitesi</h3>
+    <p>Siteyi haftalık olarak geliştiriyorum.</p>
+    <label for="takip-spacelog">Proje durumu</label>
+    <select id="takip-spacelog" class="proje-durum-secimi"><option>Planlanıyor</option><option selected>Devam ediyor</option><option>Tamamlandı</option></select>
+  </article>
+</div>
+<p id="proje-durum-ozet" class="proje-durum-ozet" role="status" aria-live="polite">Proje durumları hesaplanıyor...</p>
+</section>
+<hr/>
 <h2>Yakın hedeflerim</h2>
 <ol>
 <li>Elektroniği daha iyi anlamak</li>
@@ -79,5 +113,6 @@
 <article class="resimli-blok"><img alt="OpenRocket gövde modelleme ekran görüntüsü" loading="lazy" src="img/openrocket-denemem.jpg"/><div><span class="bolum-kicker">HEDEF · ROKET TASARIMI</span><h3>OpenRocket Çalışmalarımı Geliştirmek</h3><p>İlk roket modelleme denememi gerçekleştirdim. Sonraki hedefim simülasyon araçlarını daha iyi öğrenip tasarımı adım adım geliştirmek.</p></div></article><hr/>
 </main>
 <footer><p><strong>SpaceLog</strong> | Uzay, teknoloji ve mühendislik yolculuğum</p></footer>
+<script src="js/hedefler.js"></script>
 </body>
 </html>

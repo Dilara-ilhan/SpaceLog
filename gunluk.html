@@ -31,10 +31,37 @@
 <main class="gunluk-ana">
 <h1>Kişisel Günlüğüm</h1>
 <p class="gunluk-giris">Yarışmalar, ekip çalışmaları, atölye ziyaretleri ve unutamadığım anlar... Deneyimlerimi fotoğraflarla birlikte burada paylaşıyorum.</p>
+<!-- HAFTA 7: Günlük arama -->
+<section class="gunluk-arama-panel" aria-labelledby="gunluk-arama-baslik">
+  <h2 id="gunluk-arama-baslik">Günlüğümde Ara</h2>
+  <p class="gunluk-arama-aciklama">Eski ve yeni günlüklerini konuya göre bulabilirsin.</p>
+  <div class="gunluk-arama-yerlesim">
+    <div>
+      <label for="gunluk-arama">Kelime ara</label>
+      <input id="gunluk-arama" type="search" placeholder="Örn. drone, atölye, uydu" autocomplete="off"/>
+    </div>
+    <div>
+      <label for="gunluk-filtre">Kategori seç</label>
+      <select id="gunluk-filtre">
+        <option value="tum">Tüm kategoriler</option>
+        <option value="drone">Drone / İHA</option>
+        <option value="atolye">Atölye</option>
+        <option value="uydu">Model Uydu</option>
+        <option value="etkinlik">Topluluk Etkinliği</option>
+        <option value="elektronik">Elektronik</option>
+        <option value="yazilim">Yazılım</option>
+        <option value="mekanik">Mekanik</option>
+        <option value="uzay">Uzay</option>
+      </select>
+    </div>
+    <button id="gunluk-arama-temizle" class="gunluk-ikincil-buton" type="button">Filtreleri temizle</button>
+  </div>
+  <p id="gunluk-arama-sonuc" role="status" aria-live="polite">8 günlük kaydı görüntüleniyor.</p>
+</section>
 <section class="yeni-gunlukler" aria-label="Son deneyimlerim">
 <h2>Son Deneyimlerim</h2>
 <p>TSK Uçangöz etkinliği ve Millî Teknoloji Atölyesi'nden yeni fotoğraflarım.</p>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="drone">
   <img src="img/tsk-drone-1.png" alt="Drone yarışması alanında bir insansız hava aracının önünde çekilmiş fotoğraf" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">TSK · UÇANGÖZ</span>
@@ -42,7 +69,7 @@
     <p>Uçangöz yarışmasında drone sistemlerini ve yarışma ortamını yakından inceleme fırsatı buldum. Bu deneyim, insansız hava araçlarına olan ilgimi daha da artırdı.</p>
   </div>
 </article>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="drone">
   <img src="img/tsk-drone-2.png" alt="Etkinlik alanındaki tanıtım duvarı önünde çekilmiş fotoğraf" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">TSK · UÇANGÖZ</span>
@@ -50,7 +77,7 @@
     <p>Etkinlik sırasında farklı çalışmaların sergilendiği alanları gezdim. Yarışma atmosferini yerinde görmek benim için güzel bir deneyimdi.</p>
   </div>
 </article>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="atolye">
   <img src="img/mta-tanitim-gunu.png" alt="Atölyeyi ziyaret eden öğrencilerle çalışma tezgâhının başında" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">MİLLÎ TEKNOLOJİ ATÖLYESİ</span>
@@ -58,7 +85,7 @@
     <p>MTA atölyesine gelen öğrencilere çalışma ortamımızı ve kullandığımız ekipmanları tanıttık. Birlikte yürütülen çalışmaları paylaşmak çok keyifliydi.</p>
   </div>
 </article>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="atolye">
   <img src="img/mta-calisma-alanlari.png" alt="Atölye ziyaretinde farklı üretim ekipmanlarını yakından inceleyen grup" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">MİLLÎ TEKNOLOJİ ATÖLYESİ</span>
@@ -70,7 +97,7 @@
 <section class="yeni-gunlukler" aria-label="Önceki günlüklerim">
 <h2>Önceki Günlüklerim</h2>
 <p>Model uydu yarışması ve topluluk çalışmalarından önceki anılarım.</p>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="uydu">
   <img src="img/yarismaci-yaka-karti.png" alt="11. TÜRKSAT Model Uydu Yarışması yarışmacı kartım" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">MODEL UYDU</span>
@@ -78,7 +105,7 @@
     <p>11. TÜRKSAT Model Uydu Yarışması&#x27;na Hidrosphere takımıyla katıldım. Bir projeyi yarışma ortamına taşımanın nasıl bir deneyim olduğunu gördüm.</p>
   </div>
 </article>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="uydu">
   <img class="gunluk-odak-foto" src="img/yarisma-tekli-fotograf.png" alt="Model uydu yarışma alanından fotoğraf" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">MODEL UYDU</span>
@@ -86,7 +113,7 @@
     <p>Takım arkadaşlarımla hazırlık ve yarışma sürecini yaşamak, teknik çalışmalar kadar iletişimin de önemli olduğunu gösterdi.</p>
   </div>
 </article>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="uydu">
   <img src="img/tv-haber-goruntusu.png" alt="Model uydu yarışmasının televizyon haberindeki görüntüsü" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">YARIŞMADAN BİR AN</span>
@@ -94,7 +121,7 @@
     <p>Model uydu yarışmasındaki görüntüler bir televizyon haberine de yansıdı.</p>
   </div>
 </article>
-<article class="resimli-blok gunluk-karti">
+<article class="resimli-blok gunluk-karti" data-kategori="etkinlik">
   <img src="img/tse-etkinlik-fotografi.png" alt="Dünya Standartlar Günü etkinliğinden fotoğraf" loading="lazy">
   <div class="gunluk-karti-metin">
     <span class="bolum-kicker">TOPLULUK ETKİNLİĞİ</span>
@@ -103,8 +130,23 @@
   </div>
 </article>
 </section>
+<!-- HAFTA 7: İsteğe bağlı, sadece sayfa açıkken yaşayan günlük ekleme alanı -->
+<section class="gunluk-ekleme-panel" aria-labelledby="gunluk-ekle-baslik">
+  <span class="bolum-kicker">HAFTA 7 · YENİ</span>
+  <h2 id="gunluk-ekle-baslik">Kısa Bir Günlük Notu Ekle</h2>
+  <p>Başlık, kategori ve açıklama yazarak yeni bir kart oluşturabilirsin. Not sayfa yenilenince silinir.</p>
+  <form id="gunluk-ekle-formu">
+    <div class="gunluk-form-alan"><label for="gunluk-baslik">Başlık</label><input id="gunluk-baslik" maxlength="80" placeholder="Örn. Yeni devre denemem" required/></div>
+    <div class="gunluk-form-alan"><label for="gunluk-kategori">Alan</label><select id="gunluk-kategori"><option>Elektronik</option><option>Yazılım</option><option>Mekanik</option><option>Uzay</option><option>Drone / İHA</option><option>Atölye</option><option>Model Uydu</option><option>Topluluk Etkinliği</option></select></div>
+    <div class="gunluk-form-alan"><label for="gunluk-aciklama">Kısa açıklama</label><textarea id="gunluk-aciklama" maxlength="400" rows="3" placeholder="Bugün neler öğrendin?" required></textarea></div>
+    <button type="submit" class="gunluk-ekle-buton">Günlüğe Ekle</button>
+    <p id="gunluk-ekleme-hata" class="gunluk-ekleme-hata" role="status" aria-live="polite"></p>
+  </form>
+  <div id="gunluk-yeni-liste" class="gunluk-yeni-liste" aria-live="polite"></div>
+</section>
 <p class="gunluk-alt-baglanti"><a href="uydu.html">Model uydunun teknik ve yarışma günlüğüne geç →</a></p>
 </main>
 <footer><p><strong>SpaceLog</strong> | Uzay, teknoloji ve mühendislik yolculuğum</p></footer>
+<script src="js/gunluk.js"></script>
 </body>
 </html>

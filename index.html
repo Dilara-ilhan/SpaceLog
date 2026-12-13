@@ -55,6 +55,7 @@
 </a>
 </div>
 </section>
+<!-- Hafta 4: JavaScript ile canlı geri sayım -->
 <section aria-labelledby="geri-sayim-baslik" class="geri-sayim">
 <div class="geri-sayim-icerik"><div class="sayac-ust-gorsel"><img alt="Starship roketinin fırlatma kulesindeki görüntüsü; Metop-SGB1 görevi için temsilî roket fotoğrafı" loading="lazy" src="img/haber-starship.jpg"/><span>UZAY FIRLATMALARI · TEMSİLÎ GÖRSEL</span></div>
 <h2 id="geri-sayim-baslik">Roket Fırlatma Geri Sayımı</h2>
@@ -77,6 +78,48 @@
 <p aria-live="polite" id="sayac-mesaj">Metop-SGB1 görevi için geri sayım hazırlanıyor...</p>
 </div>
 </section>
+<!-- HAFTA 7: Site içinde gösterilen bildirimler. Dış servis kullanılmaz. -->
+<section class="site-bildirimler" aria-labelledby="bildirim-baslik">
+  <div class="site-bildirim-ust">
+    <div>
+      <span class="bolum-kicker">HAFTA 7 · SPACELOG</span>
+      <h2 id="bildirim-baslik">Uzay Bildirimleri</h2>
+      <p>Seçtiğim uzay gelişmeleri ve proje geri sayımına ilişkin kısa hatırlatmalar.</p>
+    </div>
+    <button id="bildirim-dugmesi" type="button" aria-controls="bildirim-icerik" aria-expanded="true">Bildirimleri gizle</button>
+  </div>
+  <div id="bildirim-icerik">
+    <div class="bildirim-araclar" aria-label="Bildirim filtreleri">
+      <div class="bildirim-filtreler">
+        <button class="bildirim-filtre aktif" type="button" data-tur="tum" aria-pressed="true">Tümü</button>
+        <button class="bildirim-filtre" type="button" data-tur="firlatma" aria-pressed="false">🚀 Fırlatma</button>
+        <button class="bildirim-filtre" type="button" data-tur="haber" aria-pressed="false">🔭 Uzay</button>
+        <button class="bildirim-filtre" type="button" data-tur="tarih" aria-pressed="false">🗓️ Tarih</button>
+      </div>
+    </div>
+    <p id="bildirim-filtre-sonuc" class="bildirim-filtre-sonuc" role="status" aria-live="polite">3 bildirim gösteriliyor.</p>
+    <div class="site-bildirim-icerik">
+    <article class="site-bildirim-karti" data-tur="firlatma">
+      <span class="bildirim-tur">🚀 PLANLANAN FIRLATMA</span>
+      <h3>Ariane 6 — Metop-SGB1</h3>
+      <p id="bildirim-roket-mesaj">Fırlatma için planlanan tarih kontrol ediliyor...</p>
+      <a href="#geri-sayim-baslik">Geri sayım bölümüne git</a>
+    </article>
+    <article class="site-bildirim-karti" data-tur="haber">
+      <span class="bildirim-tur">🔭 UZAY GELİŞMELERİ</span>
+      <h3>James Webb gözlemleri</h3>
+      <p>James Webb'in galaksi gözlemleri hakkındaki seçilmiş arşiv haberine göz atabilirsin.</p>
+      <a href="haberler.html">Haberler sayfasına git</a>
+    </article>
+    <article class="site-bildirim-karti" data-tur="tarih">
+      <span class="bildirim-tur">🗓️ UZAY TARİHİ</span>
+      <h3>Uzay tarihinden önemli olaylar</h3>
+      <p>Sputnik 1, Apollo 11 ve diğer tarihî görevleri Tarihte Bugün sayfasında derledim.</p>
+      <a href="tarihte-bugun.html">Uzay tarihini incele</a>
+    </article>
+    </div>
+  </div>
+  </section>
 <main>
 <h2>Merhaba, ben Dilara!</h2>
 <p>Uzay, elektronik, yazılım ve mühendislik çalışmalarımı; atölye deneyimlerimi ve öğrendiklerimi burada paylaşıyorum.</p>
@@ -146,5 +189,6 @@
 </main>
 <footer><p><strong>SpaceLog</strong> | Uzay, teknoloji ve mühendislik yolculuğum</p></footer>
 <script src="js/script.js"></script>
+<script src="js/bildirimler.js"></script>
 </body>
 </html>
