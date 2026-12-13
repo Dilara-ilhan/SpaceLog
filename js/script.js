@@ -1,3 +1,4 @@
+/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 const tarihAlani = document.getElementById("firlatma-tarihi");
 const baslatButonu = document.getElementById("sayaci-baslat");
 const durdurButonu = document.getElementById("sayaci-durdur");

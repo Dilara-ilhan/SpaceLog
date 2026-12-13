@@ -1,4 +1,7 @@
+/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 "use strict";
+// Hafta 6: Üye kayıtlarını görüntüleme (Read), düzenleme (Update) ve silme (Delete).
+// Yeni üye oluşturma (Create) 5. haftadaki uyelik.js tarafından yapılır.
 const KAYIT_ANAHTARI = "spacelog_uyeler";
 const liste = document.getElementById("uye-liste");
 const arama = document.getElementById("uye-arama");
@@ -22,6 +25,7 @@ function durumGoster(metin, hataMi = false) {
     islemSonucu.textContent = metin;
 }
 
+// READ: Daha önceki haftada kullanılan aynı localStorage anahtarından oku.
 function kayitlariYukle() {
     try {
         const saklanan = localStorage.getItem(KAYIT_ANAHTARI);
@@ -68,6 +72,7 @@ function duzenlemeyiKapat() {
     duzenlenenIndex = null;
 }
 
+// READ: Kartları mevcut kayıtlardan dinamik oluşturuyoruz.
 function listeyiGoster() {
     liste.replaceChildren();
     uyeSayisi.textContent = kayitlar.length + " kayıt";
@@ -137,6 +142,7 @@ function listeyiGoster() {
     });
 }
 
+// UPDATE: Düzenleyeceğimiz üyenin bilgilerini forma doldur.
 function duzenlemeyiAc(index) {
     const uye = kayitlar[index];
     if (!uye) return;
@@ -194,6 +200,7 @@ duzenleFormu.addEventListener("submit", function (olay) {
     durumGoster("Üye bilgileri başarıyla güncellendi.");
 });
 
+// DELETE: Kullanıcı onayı sonrası ilgili kaydı diziden çıkar.
 function uyeyiSil(index) {
     const uye = kayitlar[index];
     if (!uye) return;

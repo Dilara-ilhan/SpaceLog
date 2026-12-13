@@ -1,3 +1,4 @@
+/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 let begeni = 0;
 let begenildi = false;
 const dugme = document.querySelector("#uydu-begen");
