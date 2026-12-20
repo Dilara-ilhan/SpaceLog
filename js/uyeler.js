@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 "use strict";
 // Hafta 6: Üye kayıtlarını görüntüleme (Read), düzenleme (Update) ve silme (Delete).
 // Yeni üye oluşturma (Create) 5. haftadaki uyelik.js tarafından yapılır.
@@ -220,3 +219,5 @@ document.getElementById("uye-duzenle-iptal").addEventListener("click", duzenleme
 
 kayitlariYukle();
 listeyiGoster();
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.

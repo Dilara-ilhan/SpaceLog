@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 const form = document.getElementById("uyelik-formu");
 const ad = document.getElementById("ad");
 const soyad = document.getElementById("soyad");
@@ -139,3 +138,5 @@ form.addEventListener("submit", function (olay) {
 
 ilerlemeyiGuncelle();
 profiliGuncelle();
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.

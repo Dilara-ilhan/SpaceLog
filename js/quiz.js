@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 // 7. hafta: 10 soruluk basit quiz. Her doğru cevap 10 puan.
 const quizForm = document.getElementById("uzay-quiz");
 const quizSonuc = document.getElementById("quiz-sonuc");
@@ -30,3 +29,5 @@ sifirlaButonu.addEventListener("click", function () {
     quizSonuc.hidden = true;
     quizSonuc.textContent = "";
 });
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.

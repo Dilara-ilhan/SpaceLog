@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 // 7. hafta: Göster/gizle ve kategoriye göre filtreleme.
 const bildirimDugmesi = document.getElementById("bildirim-dugmesi");
 const bildirimIcerik = document.getElementById("bildirim-icerik");
@@ -40,3 +39,5 @@ bildirimFiltreleri.forEach(function (filtre) {
         bildirimFiltreSonuc.textContent = gorunen + " bildirim gösteriliyor.";
     });
 });
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.

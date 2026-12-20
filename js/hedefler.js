@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 // 7. hafta: Basit proje durum takibi. Yüzde ve veri saklama yok.
 const projeSecimleri = document.querySelectorAll(".proje-durum-secimi");
 const projeOzet = document.getElementById("proje-durum-ozet");
@@ -18,3 +17,5 @@ projeSecimleri.forEach(function (secim) {
 });
 
 durumlariGoster();
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.

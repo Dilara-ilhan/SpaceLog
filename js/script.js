@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 const tarihAlani = document.getElementById("firlatma-tarihi");
 const baslatButonu = document.getElementById("sayaci-baslat");
 const durdurButonu = document.getElementById("sayaci-durdur");
@@ -107,3 +106,5 @@ if (resmiFirlatma > new Date()) {
 } else {
     mesaj.textContent = "Planlanan fırlatma saati geçti. Güncel takvimi kontrol et veya demo tarihini seç.";
 }
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.

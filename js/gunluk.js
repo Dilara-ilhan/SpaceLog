@@ -1,4 +1,3 @@
-/* SpaceLog - Hafta 7 | Onceki icerikler korunarak 7. hafta surumuyle uyumlu hale getirildi. */
 // HAFTA 7: Günlükte kelime arama, kategori seçme ve geçici not ekleme.
 const aramaKutusu = document.getElementById("gunluk-arama");
 const kategoriFiltresi = document.getElementById("gunluk-filtre");
@@ -65,3 +64,5 @@ ekleFormu.addEventListener("submit", function (olay) {
 });
 
 gunlukleriAra();
+
+// Hafta 8: Mevcut JavaScript islevleri korunmustur.
