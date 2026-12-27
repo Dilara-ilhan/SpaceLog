@@ -1,4 +1,4 @@
-// Hafta 8: NASA ve ESA kaynakli uzay haberlerini getir.
+
 const express = require("express");
 const path = require("path");
 const app = express();
@@ -26,8 +26,8 @@ app.get("/api/haberler", async (req, res) => {
     }
 });
 
-// Eski HTML, CSS, JS ve resimler ayni yerde kalir.
+
 app.use(express.static(path.join(__dirname)));
 app.listen(PORT, () => console.log("SpaceLog hazir: http://localhost:" + PORT + "/haberler.html"));
 
-// Hafta 8: Mevcut JavaScript islevleri korunmustur.
+
